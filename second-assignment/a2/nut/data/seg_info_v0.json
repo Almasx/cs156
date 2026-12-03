@@ -1,0 +1,250 @@
+{
+ "363af577-2f51-4d27-b76a-407e68de880a": {
+  "n_food_boxes": 4,
+  "n_cont_boxes": 4,
+  "sam_iou_food": 0.9095383882522583,
+  "sam_iou_cont": 0.9109973907470703,
+  "food_frac": 0.3098042805989583,
+  "cont_frac": 0.2938283284505208
+ },
+ "393102DF-E31E-4113-BF17-FE726FF810AE": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 3,
+  "sam_iou_food": 0.9555803537368774,
+  "sam_iou_cont": 0.9791024923324585,
+  "food_frac": 0.17885335286458334,
+  "cont_frac": 0.1642795138888889
+ },
+ "3b0a9082-ec8f-47d2-b5da-2f24cf90e12c": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 1,
+  "sam_iou_food": 0.9575290679931641,
+  "sam_iou_cont": 0.9819312691688538,
+  "food_frac": 0.4628845776993925,
+  "cont_frac": 0.7327846364883402
+ },
+ "IMG_1115": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 2,
+  "sam_iou_food": 0.9487309455871582,
+  "sam_iou_cont": 0.9508025646209717,
+  "food_frac": 0.25566736857096356,
+  "cont_frac": 0.06472269694010417
+ },
+ "IMG_1524": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 3,
+  "sam_iou_food": 0.7849916815757751,
+  "sam_iou_cont": 0.939447820186615,
+  "food_frac": 0.28424962361653644,
+  "cont_frac": 0.5058606465657552
+ },
+ "IMG_1525": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 2,
+  "sam_iou_food": 0.9600432515144348,
+  "sam_iou_cont": 0.9468675851821899,
+  "food_frac": 0.35731760660807294,
+  "cont_frac": 0.38271331787109375
+ },
+ "IMG_1530": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 5,
+  "sam_iou_food": 0.9961540699005127,
+  "sam_iou_cont": 0.9293288588523865,
+  "food_frac": 0.07279713948567708,
+  "cont_frac": 0.10680898030598958
+ },
+ "IMG_1613": {
+  "n_food_boxes": 2,
+  "n_cont_boxes": 3,
+  "sam_iou_food": 0.8795058727264404,
+  "sam_iou_cont": 0.936054527759552,
+  "food_frac": 0.3194986979166667,
+  "cont_frac": 0.20374933878580728
+ },
+ "IMG_17623389-58A7-4349-9B20-A6FDD9918E03": {
+  "n_food_boxes": 3,
+  "n_cont_boxes": 3,
+  "sam_iou_food": 0.985344409942627,
+  "sam_iou_cont": 0.984010636806488,
+  "food_frac": 0.16129557291666666,
+  "cont_frac": 0.3180376688639323
+ },
+ "IMG_1E2A819C-7226-4075-8D22-50AA8574B5E4": {
+  "n_food_boxes": 2,
+  "n_cont_boxes": 2,
+  "sam_iou_food": 0.9595010876655579,
+  "sam_iou_cont": 0.9438325762748718,
+  "food_frac": 0.15583165486653647,
+  "cont_frac": 0.20279057820638022
+ },
+ "IMG_2007": {
+  "n_food_boxes": 8,
+  "n_cont_boxes": 20,
+  "sam_iou_food": 0.9563664197921753,
+  "sam_iou_cont": 0.9303522109985352,
+  "food_frac": 0.15285491943359375,
+  "cont_frac": 0.037381490071614586
+ },
+ "IMG_2008": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 5,
+  "sam_iou_food": 0.9610260725021362,
+  "sam_iou_cont": 0.9643486738204956,
+  "food_frac": 0.19399134318033853,
+  "cont_frac": 0.37555185953776044
+ },
+ "IMG_2036": {
+  "n_food_boxes": 2,
+  "n_cont_boxes": 7,
+  "sam_iou_food": 0.9953387975692749,
+  "sam_iou_cont": 0.974928617477417,
+  "food_frac": 0.17499160766601562,
+  "cont_frac": 0.14984766642252603
+ },
+ "IMG_2143": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 4,
+  "sam_iou_food": 0.9542974233627319,
+  "sam_iou_cont": 0.8655364513397217,
+  "food_frac": 0.019944508870442707,
+  "cont_frac": 0.24380874633789062
+ },
+ "IMG_2775": {
+  "n_food_boxes": 3,
+  "n_cont_boxes": 1,
+  "sam_iou_food": 0.9886570572853088,
+  "sam_iou_cont": 0.958656370639801,
+  "food_frac": 0.2864551544189453,
+  "cont_frac": 0.49564552307128906
+ },
+ "IMG_2831": {
+  "n_food_boxes": 2,
+  "n_cont_boxes": 1,
+  "sam_iou_food": 1.0019054412841797,
+  "sam_iou_cont": 1.0054270029067993,
+  "food_frac": 0.35585912068684894,
+  "cont_frac": 0.7017021179199219
+ },
+ "IMG_2832": {
+  "n_food_boxes": 2,
+  "n_cont_boxes": 1,
+  "sam_iou_food": 0.9727969169616699,
+  "sam_iou_cont": 0.9761744737625122,
+  "food_frac": 0.37000147501627606,
+  "cont_frac": 0.18386459350585938
+ },
+ "IMG_2833": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 2,
+  "sam_iou_food": 0.9991284608840942,
+  "sam_iou_cont": 0.9776032567024231,
+  "food_frac": 0.31175867716471356,
+  "cont_frac": 0.7007700602213541
+ },
+ "IMG_2834": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 2,
+  "sam_iou_food": 0.9981907606124878,
+  "sam_iou_cont": 0.9571354389190674,
+  "food_frac": 0.14923604329427084,
+  "cont_frac": 0.2536048889160156
+ },
+ "IMG_2835": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 1,
+  "sam_iou_food": 0.980707049369812,
+  "sam_iou_cont": 0.9649549722671509,
+  "food_frac": 0.29740015665690106,
+  "cont_frac": 0.23624420166015625
+ },
+ "IMG_2838": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 1,
+  "sam_iou_food": 0.9858148097991943,
+  "sam_iou_cont": 0.9992964863777161,
+  "food_frac": 0.3243304848398169,
+  "cont_frac": 0.7167320687929062
+ },
+ "IMG_2914": {
+  "n_food_boxes": 7,
+  "n_cont_boxes": 1,
+  "sam_iou_food": 0.9796432852745056,
+  "sam_iou_cont": 0.9342688322067261,
+  "food_frac": 0.39034398396809894,
+  "cont_frac": 0.061695098876953125
+ },
+ "IMG_2969": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 3,
+  "sam_iou_food": 0.9757950901985168,
+  "sam_iou_cont": 0.9758642911911011,
+  "food_frac": 0.09792327880859375,
+  "cont_frac": 0.13569513956705728
+ },
+ "IMG_3027": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 4,
+  "sam_iou_food": 0.9846261739730835,
+  "sam_iou_cont": 0.982741117477417,
+  "food_frac": 0.13443120320638022,
+  "cont_frac": 0.21768315633138022
+ },
+ "IMG_3039": {
+  "n_food_boxes": 3,
+  "n_cont_boxes": 4,
+  "sam_iou_food": 0.9456367492675781,
+  "sam_iou_cont": 0.9393624067306519,
+  "food_frac": 0.39332834879557294,
+  "cont_frac": 0.455963134765625
+ },
+ "IMG_3040": {
+  "n_food_boxes": 3,
+  "n_cont_boxes": 4,
+  "sam_iou_food": 0.9372849464416504,
+  "sam_iou_cont": 0.9395367503166199,
+  "food_frac": 0.3361778259277344,
+  "cont_frac": 0.4609527587890625
+ },
+ "IMG_3731": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 5,
+  "sam_iou_food": 0.9663252830505371,
+  "sam_iou_cont": 0.9597095251083374,
+  "food_frac": 0.23522440592447916,
+  "cont_frac": 0.5233650207519531
+ },
+ "IMG_3793": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 3,
+  "sam_iou_food": 0.9553675651550293,
+  "sam_iou_cont": 0.9760493636131287,
+  "food_frac": 0.0483245849609375,
+  "cont_frac": 0.4131304423014323
+ },
+ "IMG_3807": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 1,
+  "sam_iou_food": 0.9752411842346191,
+  "sam_iou_cont": 0.9691992402076721,
+  "food_frac": 0.3149833679199219,
+  "cont_frac": 0.4921684265136719
+ },
+ "IMG_3809": {
+  "n_food_boxes": 4,
+  "n_cont_boxes": 1,
+  "sam_iou_food": 0.9850745797157288,
+  "sam_iou_cont": 0.91057288646698,
+  "food_frac": 0.4095166524251302,
+  "cont_frac": 0.12752787272135416
+ },
+ "IMG_3899": {
+  "n_food_boxes": 1,
+  "n_cont_boxes": 1,
+  "sam_iou_food": 0.9504147171974182,
+  "sam_iou_cont": 0.9485763907432556,
+  "food_frac": 0.38673146565755206,
+  "cont_frac": 0.4946250915527344
+ }
+}

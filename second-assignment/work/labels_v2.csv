@@ -1,0 +1,146 @@
+file,setting,cuisine,main_protein,meal_type,container,n_items,est_kcal_bucket,people_visible,is_screenshot_or_download,confidence,short_description,oak_tray
+363af577-2f51-4d27-b76a-407e68de880a.JPG,restaurant,american,beef,lunch_dinner,plate,3,high,0,0,2,"steak with grilled peppers and dark sauce, other plates behind",0
+393102DF-E31E-4113-BF17-FE726FF810AE.JPG,home,american,plant,lunch_dinner,plate,1,mid,0,0,2,salad with croutons and shredded cheese on a patterned plate,0
+3b0a9082-ec8f-47d2-b5da-2f24cf90e12c.JPG,home,central_asian,unclear,lunch_dinner,plate,1,mid,0,0,1,"noodles with tomato vegetable sauce, looks like laghman",0
+IMG_1115.HEIC,takeout,mexican,unclear,lunch_dinner,bowl,1,mid,1,0,1,"burrito bowl style salad in foil with chips, someone's arm at the top",0
+IMG_1524.HEIC,home,american,beef,lunch_dinner,tray_box,2,high,0,0,2,meal prep glass box with steak bites and cheesy egg or mac,0
+IMG_1525.HEIC,home,american,beef,lunch_dinner,tray_box,2,high,0,0,2,"meal prep glass box with steak bites and cheesy egg or mac, fork",0
+IMG_1530.HEIC,home,american,beef,lunch_dinner,tray_box,1,mid,0,0,2,"glass box of steak cubes, hand pouring seasoning jar",0
+IMG_1613.HEIC,home,other,mixed,lunch_dinner,pan,4,mid,0,0,2,"greens, sweet potato, tortilla and egg in a dark pan",0
+IMG_17623389-58A7-4349-9B20-A6FDD9918E03.JPEG,unclear,american,plant,breakfast,bowl,1,low,0,0,1,oatmeal or yogurt with blueberries in a paper bowl,0
+IMG_1E2A819C-7226-4075-8D22-50AA8574B5E4.JPEG,unclear,other,beef,lunch_dinner,plate,3,mid,0,0,1,"beef cubes, broccoli, red cabbage and avocado on a tray",0
+IMG_2007.HEIC,restaurant,korean,mixed,lunch_dinner,bowl,6,high,1,0,3,"table full of korean dishes with bibimbap, people's arms at the top",0
+IMG_2008.HEIC,restaurant,korean,pork,lunch_dinner,bowl,1,high,0,0,2,spicy stir fry in a black stone bowl with chopsticks,0
+IMG_2036.HEIC,restaurant,other,unclear,lunch_dinner,bowl,2,mid,0,0,2,red beet soup like borscht with herbs and bread on a wooden board,0
+IMG_2143.HEIC,home,other,unclear,lunch_dinner,pan,1,low,0,0,2,yellow green soup in a pot with ladle,0
+IMG_2775.heic,home,other,egg,breakfast,plate,1,mid,0,0,3,two cloud eggs on a speckled plate,0
+IMG_2831.HEIC,home,other,egg,breakfast,plate,1,mid,0,0,3,one cloud egg on a plate,0
+IMG_2832.HEIC,home,other,egg,breakfast,plate,1,mid,0,0,3,cloud egg on a plate by a window,0
+IMG_2833.HEIC,home,other,egg,breakfast,plate,1,mid,0,0,3,"cloud egg on a plate, thumb at the edge",0
+IMG_2834.HEIC,home,other,egg,breakfast,plate,1,mid,0,0,3,cloud egg seen from a low angle,0
+IMG_2835.HEIC,home,other,egg,breakfast,plate,1,mid,0,0,3,"cloud egg on a plate, thumb at the edge",0
+IMG_2838.jpg,home,other,egg,breakfast,plate,1,mid,0,0,3,close up of a cloud egg,0
+IMG_2914.HEIC,unclear,other,mixed,breakfast,plate,6,high,0,0,2,"full breakfast plate with toast, tomato, avocado, beans, fried egg and sausage",0
+IMG_2969.HEIC,restaurant,japanese,unclear,lunch_dinner,bowl,1,mid,0,0,2,"noodle soup with egg, corn and carrot on a tray, own legs in frame",0
+IMG_3027.HEIC,restaurant,other,fish_seafood,lunch_dinner,bowl,1,mid,0,0,1,dark bowl with squid or octopus and green beans,0
+IMG_3039.HEIC,takeout,japanese,fish_seafood,lunch_dinner,tray_box,4,high,0,0,3,"takeout sushi tray with salmon nigiri, rolls and a fried cutlet",0
+IMG_3040.HEIC,takeout,japanese,fish_seafood,lunch_dinner,tray_box,4,high,0,0,3,"takeout sushi tray with salmon nigiri, rolls and a fried cutlet",0
+IMG_3731.HEIC,home,other,mixed,lunch_dinner,pan,2,mid,0,0,1,"pan of broccoli, yellow tomatoes and peppers over ground meat",0
+IMG_3793.HEIC,home,italian,chicken,lunch_dinner,pan,2,mid,0,0,1,"pan of noodles with chicken, broccoli and mandarin pieces, second container beside",0
+IMG_3807.HEIC,home,other,mixed,lunch_dinner,pan,3,mid,0,0,2,"pan with eggs, kale, chicken and mandarins",0
+IMG_3809.HEIC,home,other,mixed,lunch_dinner,pan,3,mid,0,0,2,"pan with eggs, kale, chicken and mandarins, fork and hand at the edge",0
+IMG_3899.HEIC,home,other,mixed,lunch_dinner,pan,2,mid,0,0,1,"pan of broccoli, peppers and ground meat on the stove",0
+IMG_3900.HEIC,home,other,mixed,breakfast,pan,4,mid,0,0,1,"pan of kale, egg, banana, blueberries and peppers",0
+IMG_3901.HEIC,home,other,mixed,breakfast,pan,4,mid,0,0,1,"pan of kale, egg, banana, blueberries and peppers, own legs in frame",0
+IMG_3934.HEIC,home,italian,chicken,lunch_dinner,pan,2,mid,0,0,1,"pan of spaghetti with chicken, broccoli and orange peppers on a steel counter",0
+IMG_3953.HEIC,unclear,other,mixed,lunch_dinner,pan,4,mid,0,0,1,"pan of grains, vegetables, cheese and blueberries held over a tile floor",0
+IMG_3956.HEIC,home,american,beef,lunch_dinner,pan,4,high,0,0,3,"black pan with steak, peppers, sweet potato and blueberries",0
+IMG_3958.JPG,home,american,beef,lunch_dinner,pan,4,high,0,0,3,"black pan with steak, peppers, sweet potato and blueberries, second pan behind",0
+IMG_3974.HEIC,home,american,beef,lunch_dinner,pan,3,high,0,0,3,sliced steak with blueberries and cherry tomatoes in a black pan,0
+IMG_3EFEE12E-3706-4083-8F2F-03871F85881D.JPEG,unclear,american,plant,breakfast,bowl,1,low,0,0,1,"blueberry oatmeal or yogurt in a paper bowl, wrist at the top",0
+IMG_4002.HEIC,home,italian,chicken,lunch_dinner,pan,2,mid,0,0,2,pan of linguine with chicken and vegetables,0
+IMG_4003.HEIC,home,italian,unclear,lunch_dinner,pan,2,mid,0,0,1,pan of linguine in sauce with a wooden spoon,0
+IMG_4045.HEIC,home,italian,mixed,lunch_dinner,pan,2,mid,0,0,1,"pan of spaghetti with meat and peppers, own feet in frame",0
+IMG_4046.HEIC,home,italian,mixed,lunch_dinner,pan,2,mid,0,0,1,"pan of spaghetti with meat and peppers, own feet in frame",0
+IMG_4050.HEIC,restaurant,other,chicken,lunch_dinner,plate,3,high,0,0,1,large plate with salad and a breaded cutlet with mushrooms,0
+IMG_4109.HEIC,home,other,plant,lunch_dinner,pan,3,mid,0,0,2,"pan of kale, black beans, squash and feta with a banana beside",0
+IMG_4133.HEIC,restaurant,mexican,unclear,lunch_dinner,plate,2,high,0,0,2,half eaten burrito with red cabbage and salsa,0
+IMG_4142.HEIC,home,other,mixed,lunch_dinner,pan,3,mid,0,0,2,"pan on the stove with kale, peppers, mandarin and ground meat",0
+IMG_4146.HEIC,home,other,mixed,lunch_dinner,pan,3,mid,0,0,2,"pan on the stove with kale, carrots, mandarin and ground meat",0
+IMG_4153.HEIC,restaurant,central_asian,unclear,lunch_dinner,tray_box,1,high,1,0,2,"fried flatbread pie with red sauce on a tray, diner's hands at the top",0
+IMG_4165.HEIC,home,other,mixed,lunch_dinner,pan,3,mid,0,0,1,"pan of kale, mandarin, tomato and egg",0
+IMG_4179.HEIC,home,other,mixed,lunch_dinner,pan,3,mid,0,0,1,"pan with peppers, squash, ground meat and cheese cubes",0
+IMG_4226.HEIC,restaurant,other,unclear,lunch_dinner,bowl,1,mid,0,0,1,noodles in an enamel bowl with a slice of bread,0
+IMG_4233.HEIC,restaurant,chinese,unclear,lunch_dinner,bowl,1,high,0,0,2,spicy red noodle soup with meat in a black bowl,0
+IMG_4276.HEIC,restaurant,japanese,fish_seafood,lunch_dinner,bowl,1,high,1,0,2,"tempura rice bowl with chopsticks, diner at top right",0
+IMG_4311.HEIC,restaurant,other,beef,lunch_dinner,plate,3,mid,0,0,1,"[oak tray] cafeteria tray with beef slices, tomatoes and salad, cup beside",1
+IMG_4312.HEIC,restaurant,other,beef,lunch_dinner,plate,3,mid,0,0,1,"[oak tray] cafeteria tray with beef slices, tomatoes and salad, cup beside",1
+IMG_4325.HEIC,restaurant,other,mixed,breakfast,plate,4,mid,0,0,1,"[oak tray] tray plate with bread, egg, red cabbage, greens and tomato",1
+IMG_4340.HEIC,restaurant,japanese,pork,lunch_dinner,bowl,1,high,0,0,2,"ramen with pork, egg and green onion in a black bowl",0
+IMG_4397.HEIC,restaurant,italian,chicken,lunch_dinner,plate,2,mid,0,0,1,[oak tray] tray plate of spaghetti with chicken and pickled cabbage,1
+IMG_4398.HEIC,restaurant,italian,chicken,lunch_dinner,plate,2,mid,0,0,1,[oak tray] tray plate of spaghetti with chicken and pickled cabbage,1
+IMG_4404.HEIC,restaurant,other,unclear,lunch_dinner,plate,3,mid,0,0,1,"[oak tray] tray with salad plate, berry bowl and cup",1
+IMG_4405.HEIC,restaurant,other,mixed,lunch_dinner,plate,4,high,0,0,1,"[oak tray] plate with pasta, shrimp or fish, bread, salad and avocado, berry bowl",1
+IMG_4444.HEIC,restaurant,american,beef,lunch_dinner,plate,3,mid,0,0,1,"[oak tray] steak slices on a plate with a bowl of greens and nuts, bread",1
+IMG_4445.HEIC,restaurant,american,beef,lunch_dinner,plate,2,mid,0,0,1,"[oak tray] half eaten steak on a plate with forks, small bowl of greens",1
+IMG_4450.HEIC,restaurant,american,beef,lunch_dinner,plate,4,high,0,0,1,"[oak tray] steak with tomatoes, avocado, kale and lemon",1
+IMG_4471.HEIC,restaurant,italian,chicken,lunch_dinner,plate,3,high,0,0,1,"[oak tray] spaghetti with chicken, avocado and peppers",1
+IMG_4483.HEIC,restaurant,other,egg,breakfast,plate,4,mid,0,0,1,"[oak tray] toast, fried egg, spinach, avocado and tomatoes on a tray",1
+IMG_4499.HEIC,restaurant,other,fish_seafood,lunch_dinner,plate,3,mid,0,0,1,"[oak tray] salmon with salad, avocado and tomatoes",1
+IMG_4593.HEIC,restaurant,american,chicken,lunch_dinner,bowl,1,mid,0,0,2,wooden bowl chicken salad on a rustic table,0
+IMG_4595.HEIC,restaurant,other,beef,lunch_dinner,plate,3,mid,0,0,1,"[oak tray] small plate of rice, steak, avocado and tomatoes",1
+IMG_4634.HEIC,restaurant,other,beef,lunch_dinner,plate,4,high,0,0,1,"[oak tray] tray with rice, steak, salad, toast and a blueberry bowl",1
+IMG_4635.HEIC,restaurant,other,beef,lunch_dinner,plate,4,high,0,0,1,"[oak tray] tray with rice, steak, salad, toast and a blueberry bowl",1
+IMG_4642.HEIC,restaurant,other,plant,lunch_dinner,plate,2,low,0,0,1,[oak tray] green salad with tomatoes and cheese on a plate,1
+IMG_4665.HEIC,restaurant,american,beef,lunch_dinner,tray_box,2,high,0,0,3,"fast food burger and fries on a red tray, hand at the edge",0
+IMG_4676.HEIC,restaurant,other,egg,unclear,plate,3,mid,0,0,1,"[oak tray] plate of scrambled egg, spinach and peppers",1
+IMG_4677.HEIC,restaurant,other,egg,unclear,plate,3,mid,0,0,1,"[oak tray] plate of scrambled egg, spinach, peppers and tomato",1
+IMG_4679.HEIC,home,other,egg,breakfast,pan,3,mid,0,0,3,"pan with fried eggs, avocado and toast on an induction hob",0
+IMG_4684.HEIC,restaurant,other,fish_seafood,lunch_dinner,plate,3,mid,0,0,1,"[oak tray] salmon, rice, tomatoes, spinach and avocado",1
+IMG_4693.HEIC,restaurant,other,egg,lunch_dinner,plate,3,mid,0,0,1,"[oak tray] scrambled egg with mushrooms, peppers and avocado",1
+IMG_4695.HEIC,unclear,other,plant,lunch_dinner,plate,1,low,0,0,1,"mushrooms, spinach and tomato on a plate on a grey table",0
+IMG_4696.HEIC,restaurant,other,egg,lunch_dinner,plate,2,mid,0,0,1,[oak tray] scrambled egg with mushrooms and tomatoes,1
+IMG_4699.HEIC,restaurant,japanese,pork,lunch_dinner,plate,4,high,1,0,2,"table of katsu curry and rice plates, diners' knees visible",0
+IMG_4740.HEIC,restaurant,other,mixed,breakfast,plate,4,mid,0,0,1,"[oak tray] plate with egg, bacon, salad, peppers, toast and coffee",1
+IMG_4767.HEIC,restaurant,korean,mixed,lunch_dinner,bowl,3,high,0,0,2,"stone bowl of noodles with kimchi and egg, side dish bowl",0
+IMG_4797.HEIC,restaurant,other,mixed,breakfast,plate,4,mid,0,0,1,"[oak tray] plate with sausage, egg, tomatoes and bread",1
+IMG_4819.HEIC,unclear,other,fish_seafood,lunch_dinner,plate,3,mid,0,0,1,"fish fillets with broccoli, peppers and rice",0
+IMG_4839.HEIC,restaurant,other,mixed,lunch_dinner,plate,4,mid,0,0,1,"[oak tray] plate with beef, broccoli, avocado, tomato and egg",1
+IMG_4864.HEIC,restaurant,other,fish_seafood,lunch_dinner,plate,4,mid,0,0,1,"[oak tray] salmon, beans, potatoes and banana, own lap in frame",1
+IMG_4879.HEIC,restaurant,other,beef,lunch_dinner,plate,3,high,0,0,2,"[oak tray] steak with rice, broccoli and avocado",1
+IMG_4885.HEIC,restaurant,other,fish_seafood,lunch_dinner,plate,4,mid,0,0,1,"[oak tray] salmon with broccoli, potato and tomatoes",1
+IMG_4932.HEIC,restaurant,other,egg,breakfast,plate,2,mid,0,0,2,[oak tray] scrambled eggs with spinach and toast,1
+IMG_4939.HEIC,home,other,plant,lunch_dinner,pan,1,low,0,0,2,pan with spinach and tomatoes on an induction hob,0
+IMG_497AB8E9-F4C9-486F-A4E1-3352F9FE7C3A.JPEG,home,other,fish_seafood,lunch_dinner,pan,1,mid,0,0,3,salmon fillet with garlic in a pan on an induction hob,0
+IMG_4999.HEIC,restaurant,other,beef,lunch_dinner,plate,3,mid,0,0,1,"[oak tray] sliced steak with sweet potato and banana, own legs in frame",1
+IMG_4A66E0EE-2E48-4F8A-BA7D-2F17FE16AF74.JPEG,home,other,plant,lunch_dinner,pan,3,low,0,0,2,"pan with mushrooms, peppers and broccoli beside a kettle",0
+IMG_5003.HEIC,restaurant,other,mixed,lunch_dinner,plate,3,mid,0,0,1,"[oak tray] plate with egg, cauliflower and tomatoes, own legs in frame",1
+IMG_5004.HEIC,restaurant,other,egg,lunch_dinner,plate,2,mid,0,0,1,"[oak tray] plate with egg, cauliflower and tomatoes",1
+IMG_5035.HEIC,restaurant,other,beef,lunch_dinner,plate,3,high,0,0,2,kebab with rice and salad plus a flatbread on a red tablecloth,0
+IMG_5053.HEIC,restaurant,other,mixed,lunch_dinner,plate,4,mid,0,0,1,"[oak tray] plate with steak pieces, scrambled egg, avocado, tomatoes and kale",1
+IMG_5136.HEIC,unclear,unclear,none,snack_dessert,tray_box,1,low,0,0,2,clear plastic box of pineapple chunks,0
+IMG_5137.HEIC,home,american,plant,breakfast,other,1,mid,0,0,2,hand holding avocado toast topped with banana slices,0
+IMG_6639.HEIC,restaurant,american,beef,lunch_dinner,plate,1,high,1,0,3,"tall burger on an orange plate, hand and diners in the background",0
+IMG_6759.HEIC,restaurant,american,fish_seafood,lunch_dinner,bowl,1,mid,0,0,2,"salad with shrimp, broccoli and avocado in a wide white bowl",0
+IMG_6898.HEIC,takeout,other,chicken,lunch_dinner,tray_box,1,mid,0,0,2,"takeout box of salad with grilled chicken, tomato and cucumber",0
+IMG_6932.HEIC,restaurant,other,unclear,lunch_dinner,bowl,1,low,0,0,2,bowl of orange soup on a plate with a spoon,0
+IMG_6964.HEIC,unclear,other,mixed,lunch_dinner,plate,4,mid,0,0,1,"plate of broccoli, avocado, egg, tomato, peppers and red cabbage",0
+IMG_7314.HEIC,restaurant,american,beef,lunch_dinner,tray_box,2,high,1,0,3,"fast food burger and fries on a red tray, a diner at the top",0
+IMG_7409.HEIC,restaurant,mexican,unclear,lunch_dinner,plate,2,high,0,0,2,two burritos with red cabbage and salsa on a square plate,0
+IMG_7561.JPG,unclear,other,egg,breakfast,plate,3,mid,0,0,1,"black plate with scrambled egg, cured meat and sweet potato, fork held at the edge",0
+IMG_7861.HEIC,restaurant,other,fish_seafood,lunch_dinner,pan,1,high,1,0,3,"paella pan with shrimp and mussels, diners behind",0
+IMG_7862.HEIC,restaurant,other,fish_seafood,lunch_dinner,pan,1,high,1,0,3,"paella pan with shrimp and mussels, diners behind",0
+IMG_8099.HEIC,home,other,fish_seafood,lunch_dinner,tray_box,6,mid,0,0,2,"foil sheet pan with salmon, asparagus, zucchini, tomatoes, onion and feta",0
+IMG_8100.HEIC,home,other,fish_seafood,lunch_dinner,tray_box,6,mid,1,0,2,"foil sheet pan with salmon, asparagus, zucchini, tomatoes, onion and feta, someone's legs at the side",0
+IMG_8132.HEIC,restaurant,american,beef,lunch_dinner,plate,2,high,1,0,2,"burgers on a wooden board, a person at the side",0
+IMG_8133.HEIC,restaurant,american,beef,lunch_dinner,plate,2,high,1,0,2,"burgers on a wooden board, a person at the side",0
+IMG_8298.HEIC,home,other,fish_seafood,lunch_dinner,tray_box,6,mid,1,0,2,"sheet pan with salmon, tomatoes, onion, asparagus and squash, someone beside it",0
+IMG_8299.HEIC,home,other,fish_seafood,lunch_dinner,tray_box,6,mid,1,0,2,"sheet pan with salmon, tomatoes, onion, asparagus and squash, someone beside it",0
+IMG_851DBB67-1F38-47ED-AF09-927F17B8219E.JPEG,unclear,other,mixed,lunch_dinner,plate,1,low,0,0,1,paper plate of ground meat with corn and peas,0
+IMG_8580.HEIC,unclear,other,mixed,lunch_dinner,tray_box,5,mid,0,0,1,"airplane meal tray with an egg and tomato dish, rice or porridge cup, roll and fruit cup",0
+IMG_8581.HEIC,unclear,other,mixed,lunch_dinner,tray_box,5,mid,0,0,1,"airplane meal tray with an egg and tomato dish, rice or porridge cup, roll and fruit cup",0
+IMG_8897.HEIC,home,other,egg,breakfast,pan,3,mid,0,0,3,shakshuka style eggs in a pan with rye bread and a berry cup,0
+IMG_8898.HEIC,home,other,egg,breakfast,pan,3,mid,0,0,3,shakshuka style eggs in a pan with rye bread and a berry cup,0
+IMG_8899.HEIC,home,other,egg,breakfast,pan,3,mid,0,0,3,shakshuka style eggs in a pan with rye bread and a berry cup,0
+IMG_8975.HEIC,unclear,other,plant,lunch_dinner,plate,2,low,0,0,1,green salad with berries and a fried vegetable on a white round table,0
+IMG_8995.HEIC,restaurant,american,mixed,breakfast,plate,3,high,1,0,2,"brunch table with a waffle dessert, eggs with potatoes and a salad plate, a man at the top",0
+IMG_8EC53D39-6EB4-484B-8431-7615B7FC8BDF.JPEG,home,other,egg,breakfast,pan,2,mid,0,0,3,pan of fried eggs with beans on an induction hob,0
+IMG_9148.HEIC,restaurant,italian,fish_seafood,lunch_dinner,plate,1,high,0,0,3,black pasta with shrimp,0
+IMG_9149.HEIC,restaurant,italian,fish_seafood,lunch_dinner,plate,1,high,0,0,3,black pasta with shrimp,0
+IMG_9150.HEIC,restaurant,italian,fish_seafood,lunch_dinner,plate,1,high,0,0,3,"black pasta with shrimp, close up",0
+IMG_9168.HEIC,home,other,plant,lunch_dinner,pan,3,mid,0,0,1,"pan with yogurt or feta, avocado, tomatoes and pickles with a fork",0
+IMG_9299.HEIC,home,other,fish_seafood,lunch_dinner,bowl,3,mid,0,0,1,"steel bowl with salad, tuna and toast on a steel counter",0
+IMG_9344.HEIC,home,other,mixed,lunch_dinner,pan,3,mid,0,0,1,"pan of ground meat, peppers, tomatoes and melted cheese",0
+IMG_9401.HEIC,restaurant,italian,mixed,lunch_dinner,plate,4,high,1,0,3,"table with pizza, gnocchi, soup and salad, a diner at the top",0
+IMG_9488.HEIC,home,other,fish_seafood,lunch_dinner,tray_box,5,mid,0,0,1,"sheet tray with salmon, pasta and roasted vegetables on a grey counter",0
+IMG_9535.HEIC,takeout,other,chicken,lunch_dinner,tray_box,1,mid,0,0,3,takeout box of roast chicken with lemon and herbs,0
+IMG_9536.HEIC,takeout,other,unclear,lunch_dinner,tray_box,1,mid,1,0,1,"takeout box of greens and a creamy topping, someone's hand at the side",0
+IMG_9763.HEIC,home,american,beef,lunch_dinner,plate,3,high,0,0,2,steak with salad and roasted sweet potato cubes,0
+IMG_B1DAC283-DC65-4842-8E04-BB15F33A3ABE.JPEG,restaurant,unclear,mixed,lunch_dinner,plate,3,mid,0,0,1,[oak tray] close up of dumplings or pasta with tomatoes and scallion,1
+IMG_BDA68D83-8FAA-4B2E-A515-1F2613E71273.JPEG,home,other,beef,lunch_dinner,pan,1,mid,0,0,3,piece of steak searing in a pan on an induction hob,0
+IMG_F3889F03-5FA5-4A76-8719-3C58BBE238E8.JPEG,restaurant,other,beef,lunch_dinner,plate,4,mid,0,0,2,"[oak tray] steak cubes with broccoli, avocado and red cabbage",1
+camphoto_1254324197.JPG,unclear,other,chicken,lunch_dinner,bowl,3,mid,0,0,1,"paper bowl with a breaded cutlet, sweet potato, avocado and sauce",0
+camphoto_1788596208.JPG,home,other,mixed,lunch_dinner,pan,3,mid,0,0,2,"pan with eggs, kale, mandarins and beans",0
+camphoto_1804928587.JPG,home,other,fish_seafood,lunch_dinner,tray_box,2,mid,0,0,2,glass box of leftover rice and salmon with a spoon,0
+camphoto_959030623 2.JPG,unclear,american,beef,lunch_dinner,plate,3,mid,0,0,1,"paper plate with steak, vegetables and carrots",0
+camphoto_959030623.JPG,home,other,egg,breakfast,plate,1,mid,0,0,3,cloud egg on a blue plate,0
