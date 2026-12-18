@@ -1,0 +1,9 @@
+sessions used for strength curve 161
+e1RM curve at start (2023-01-14): 186.1 lb [178.0, 195.1]
+e1RM curve at end (2026-10-08): 274.2 lb [269.0, 279.0]
+session to session sd of log e1RM around the curve: 0.0666
+lifter params a, b, phi on dev: [1.26874e+01 4.06500e-01 1.12000e-02]
+a = 12.6874 [10.5729, 13.8191]
+b = 0.4065 [0.2808, 0.4560]
+phi = 0.0112 [0.0087, 0.0129]
+dev MAE of lifter model (in sample): 2.014

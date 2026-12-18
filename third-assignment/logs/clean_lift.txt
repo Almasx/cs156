@@ -1,0 +1,3 @@
+Textbook at chest touch: shoulder moment arm 0.08 m, elbow moment arm 0.09 m, shoulder torque 78.0 N m, elbow torque 110.0 N m
+CEM technique at chest touch: shoulder moment arm 0.06 m, elbow moment arm 0.11 m, shoulder torque 47.6 N m, elbow torque 136.1 N m
+frames 100 seconds 3.32

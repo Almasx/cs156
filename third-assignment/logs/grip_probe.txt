@@ -1,0 +1,5 @@
+grip 1.0 simulated 1RM lb 228.9
+grip 1.4 simulated 1RM lb 274.2
+grip 1.6 simulated 1RM lb 274.2
+grip 1.7 simulated 1RM lb 274.2
+grip 2.1 simulated 1RM lb 200.8

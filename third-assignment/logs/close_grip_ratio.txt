@@ -1,0 +1,3 @@
+close grip sessions 18 with plain bench within 6 weeks 16
+ratio median 0.774 IQR [0.673 0.832]
+boot CI [0.686 0.832]

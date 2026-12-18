@@ -1,0 +1,3 @@
+reps rows 8135 joined 8135 athletes with reps 187 sessions with reps 965
+athletes.csv rows 279 sessions.csv rows 1788
+bench reps 1583 athletes 101 sessions 203

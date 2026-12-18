@@ -1,0 +1,27 @@
+textbook tempo (2.0 s down, 1.45 m/s cap) expected return 0.271
+sequential REINFORCE tuning (seeds 100 to 104)
+           mean    std
+lr   sd0              
+0.01 0.3  0.271  0.001
+     0.6  0.270  0.001
+0.03 0.6  0.268  0.002
+     0.3  0.268  0.003
+0.10 0.6  0.267  0.007
+     0.3  0.266  0.006
+chosen {'lr': np.float64(0.01), 'sd0': np.float64(0.3)}
+expected return after 512 sets, seeds 0 to 4
+                         mean    std    min
+method                                     
+best fixed tempo (CEM)  0.273  0.001  0.271
+sequential REINFORCE    0.270  0.000  0.270
+learned per rep tempo at average readiness (mean over seeds)
+     ecc_s  conc_vmax  reward
+rep                          
+1    1.980      1.446   0.060
+2    1.982      1.447   0.053
+3    1.983      1.447   0.046
+4    1.985      1.447   0.039
+5    1.987      1.447   0.031
+6    1.989      1.448   0.023
+7    1.991      1.448   0.014
+8    1.992      1.448  -0.003

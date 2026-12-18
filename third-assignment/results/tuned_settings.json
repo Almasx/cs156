@@ -1,0 +1,13 @@
+{
+ "cem": {
+  "pop": 32,
+  "elite": 6,
+  "alpha": 0.7
+ },
+ "reinforce": {
+  "lr": 0.3,
+  "sd0": 0.4,
+  "batch": 16,
+  "squash": true
+ }
+}

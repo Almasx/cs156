@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<line x1="800" y1="70" x2="800" y2="840" stroke="#EEF0F2" stroke-width="1.5"/>
+<text x="90.0" y="96.0" font-family="Inter" font-size="30" font-weight="500" fill="#1F2328" text-anchor="start" >Textbook</text>
+<text x="90.0" y="128.0" font-family="Inter" font-size="18" font-weight="400" fill="#6B7280" text-anchor="start" >touch -0.080 m, grip 1.60 x shoulder width, lowering 2.00 s</text>
+<line x1="60" y1="700.0" x2="760" y2="700.0" stroke="#D1D5DB" stroke-width="1.5"/>
+<rect x="190.0" y="570.0" width="402.0" height="16" rx="4" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1.5"/>
+<rect x="238.0" y="586.0" width="12" height="114.0" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1.5"/>
+<rect x="532.0" y="586.0" width="12" height="114.0" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1.5"/>
+<path d="M 133.0 696.0 C 126.0 696.0 116.8 697.2 112.0 696.0 C 107.2 694.8 104.2 691.8 104.5 688.5 C 104.8 685.2 108.5 679.2 113.5 676.5 C 118.5 673.8 128.2 673.5 134.5 672.0 C 140.8 670.5 147.0 671.5 151.0 667.5 C 155.0 663.5 157.8 655.2 158.5 648.0 C 159.2 640.8 156.8 632.0 155.5 624.0 C 154.2 616.0 150.2 607.8 151.0 600.0 C 151.8 592.2 155.0 583.5 160.0 577.5 C 165.0 571.5 173.0 569.2 181.0 564.0 C 189.0 558.8 198.5 551.2 208.0 546.0 C 217.5 540.8 227.5 535.8 238.0 532.5 C 248.5 529.2 259.5 529.2 271.0 526.5 C 282.5 523.8 296.0 519.5 307.0 516.0 C 318.0 512.5 327.0 508.1 337.0 505.5 C 347.0 502.9 356.5 501.1 367.0 500.1 C 377.5 499.1 391.0 499.2 400.0 499.5 C 409.0 499.8 413.5 500.4 421.0 501.9 C 428.5 503.4 438.0 506.4 445.0 508.5 C 452.0 510.6 457.5 513.1 463.0 514.5 C 468.5 515.9 474.0 516.1 478.0 516.6 C 482.0 517.1 484.4 518.0 487.0 517.8 C 489.6 517.6 492.0 516.7 493.6 515.4 C 495.2 514.1 495.6 511.5 496.6 510.0 C 497.6 508.5 498.3 507.2 499.6 506.4 C 500.9 505.6 503.0 505.6 504.4 505.2 C 505.8 504.8 506.8 504.5 508.0 503.7 C 509.2 502.9 510.6 501.3 511.6 500.4 C 512.6 499.4 513.4 498.2 514.3 498.0 C 515.2 497.8 516.0 498.8 517.0 499.2 C 518.0 499.6 518.8 500.5 520.0 500.4 C 521.2 500.3 522.8 499.2 524.5 498.6 C 526.2 498.0 528.0 497.1 530.5 496.8 C 533.0 496.5 536.6 496.0 539.5 496.8 C 542.4 497.6 545.5 499.4 547.6 501.9 C 549.8 504.3 551.4 507.6 552.4 511.5 C 553.4 515.4 553.8 520.2 553.6 525.0 C 553.5 529.8 552.9 535.2 551.5 540.0 C 550.1 544.8 548.0 549.5 545.5 553.5 C 543.0 557.5 540.0 561.5 536.5 564.0 C 533.0 566.5 529.8 567.8 524.5 568.8 C 519.2 569.8 540.8 569.8 505.0 570.0 C 469.2 570.2 352.5 569.8 310.0 570.0 C 267.5 570.2 264.5 570.2 250.0 571.5 C 235.5 572.8 229.8 574.0 223.0 577.5 C 216.3 581.0 213.5 586.2 209.5 592.5 C 205.5 598.8 201.0 607.2 199.0 615.0 C 197.0 622.8 198.2 631.0 197.5 639.0 C 196.8 647.0 196.5 655.0 194.5 663.0 C 192.5 671.0 189.0 681.5 185.5 687.0 C 182.0 692.5 178.8 694.5 173.5 696.0 C 168.2 697.5 160.8 696.0 154.0 696.0 C 147.2 696.0 140.0 696.0 133.0 696.0 Z" fill="#E5E7EB" stroke="#D1D5DB" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="406.0,440.5" fill="none" stroke="#BFE3F5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g stroke="#1F2328" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="430.0" y1="540.0" x2="380.4" y2="533.6" stroke-width="7"/>
+<line x1="380.4" y1="533.6" x2="406.0" y2="440.5" stroke-width="6"/>
+</g>
+<circle cx="406.0" cy="440.5" r="60.0" fill="#EEF0F2" stroke="#9CA3AF" stroke-width="1.5"/>
+<circle cx="406.0" cy="440.5" r="45.0" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.5"/>
+<circle cx="406.0" cy="440.5" r="8.4" fill="#1F2328"/>
+<circle cx="430.0" cy="540.0" r="9" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<circle cx="380.4" cy="533.6" r="8" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<g stroke="#28A9E0" stroke-width="1" stroke-dasharray="3 4">
+<line x1="430.0" y1="528.0" x2="430.0" y2="349.5"/>
+<line x1="406.0" y1="376.5" x2="406.0" y2="349.5"/>
+</g>
+<g stroke="#28A9E0" stroke-width="1.4" stroke-linecap="round"><line x1="406.0" y1="353.5" x2="430.0" y2="353.5"/><line x1="406.0" y1="347.5" x2="406.0" y2="359.5"/><line x1="430.0" y1="347.5" x2="430.0" y2="359.5"/></g><text x="442.0" y="359.5" font-family="Inter" font-size="17" font-weight="500" fill="#28A9E0" text-anchor="start" >shoulder moment arm 0.08 m</text>
+<g stroke="#28A9E0" stroke-width="1" stroke-dasharray="3 4">
+<line x1="380.4" y1="523.6" x2="380.4" y2="304.5"/>
+<line x1="406.0" y1="345.5" x2="406.0" y2="304.5"/>
+</g>
+<g stroke="#28A9E0" stroke-width="1.4" stroke-linecap="round"><line x1="380.4" y1="308.5" x2="406.0" y2="308.5"/><line x1="380.4" y1="302.5" x2="380.4" y2="314.5"/><line x1="406.0" y1="302.5" x2="406.0" y2="314.5"/></g><text x="368.4" y="314.5" font-family="Inter" font-size="17" font-weight="500" fill="#28A9E0" text-anchor="end" >elbow moment arm 0.09 m</text>
+<text x="710.0" y="96.0" font-family="Inter" font-size="22" font-weight="500" fill="#1F2328" text-anchor="end" style="font-variant-numeric:tabular-nums">2.00 s</text>
+<text x="710.0" y="128.0" font-family="Inter" font-size="18" font-weight="400" fill="#6B7280" text-anchor="end" >chest touch</text>
+<line x1="80" y1="760" x2="720" y2="760" stroke="#D1D5DB" stroke-width="1"/>
+<text x="80.0" y="790.0" font-family="Inter" font-size="15" font-weight="400" fill="#6B7280" text-anchor="start" >Bar height</text>
+<text x="80.0" y="824.0" font-family="Inter" font-size="24" font-weight="500" fill="#1F2328" text-anchor="start" style="font-variant-numeric:tabular-nums">0.00 m</text>
+<text x="208.0" y="790.0" font-family="Inter" font-size="15" font-weight="400" fill="#6B7280" text-anchor="start" >Bar speed</text>
+<text x="208.0" y="824.0" font-family="Inter" font-size="24" font-weight="500" fill="#1F2328" text-anchor="start" style="font-variant-numeric:tabular-nums">+0.00 m/s</text>
+<text x="336.0" y="790.0" font-family="Inter" font-size="15" font-weight="400" fill="#6B7280" text-anchor="start" >Bar power</text>
+<text x="336.0" y="824.0" font-family="Inter" font-size="24" font-weight="500" fill="#1F2328" text-anchor="start" style="font-variant-numeric:tabular-nums">0 W</text>
+<text x="464.0" y="790.0" font-family="Inter" font-size="15" font-weight="400" fill="#6B7280" text-anchor="start" >Shoulder torque</text>
+<text x="464.0" y="824.0" font-family="Inter" font-size="24" font-weight="500" fill="#1F2328" text-anchor="start" style="font-variant-numeric:tabular-nums">78 N m</text>
+<text x="592.0" y="790.0" font-family="Inter" font-size="15" font-weight="400" fill="#6B7280" text-anchor="start" >Elbow torque</text>
+<text x="592.0" y="824.0" font-family="Inter" font-size="24" font-weight="500" fill="#1F2328" text-anchor="start" style="font-variant-numeric:tabular-nums">110 N m</text>
+<text x="890.0" y="96.0" font-family="Inter" font-size="30" font-weight="500" fill="#1F2328" text-anchor="start" >CEM technique</text>
+<text x="890.0" y="128.0" font-family="Inter" font-size="18" font-weight="400" fill="#6B7280" text-anchor="start" >touch -0.058 m, grip 1.34 x shoulder width, lowering 1.31 s</text>
+<line x1="860" y1="700.0" x2="1560" y2="700.0" stroke="#D1D5DB" stroke-width="1.5"/>
+<rect x="990.0" y="570.0" width="402.0" height="16" rx="4" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1.5"/>
+<rect x="1038.0" y="586.0" width="12" height="114.0" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1.5"/>
+<rect x="1332.0" y="586.0" width="12" height="114.0" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1.5"/>
+<path d="M 933.0 696.0 C 926.0 696.0 916.8 697.2 912.0 696.0 C 907.2 694.8 904.2 691.8 904.5 688.5 C 904.8 685.2 908.5 679.2 913.5 676.5 C 918.5 673.8 928.2 673.5 934.5 672.0 C 940.8 670.5 947.0 671.5 951.0 667.5 C 955.0 663.5 957.8 655.2 958.5 648.0 C 959.2 640.8 956.8 632.0 955.5 624.0 C 954.2 616.0 950.2 607.8 951.0 600.0 C 951.8 592.2 955.0 583.5 960.0 577.5 C 965.0 571.5 973.0 569.2 981.0 564.0 C 989.0 558.8 998.5 551.2 1008.0 546.0 C 1017.5 540.8 1027.5 535.8 1038.0 532.5 C 1048.5 529.2 1059.5 529.2 1071.0 526.5 C 1082.5 523.8 1096.0 519.5 1107.0 516.0 C 1118.0 512.5 1127.0 508.1 1137.0 505.5 C 1147.0 502.9 1156.5 501.1 1167.0 500.1 C 1177.5 499.1 1191.0 499.2 1200.0 499.5 C 1209.0 499.8 1213.5 500.4 1221.0 501.9 C 1228.5 503.4 1238.0 506.4 1245.0 508.5 C 1252.0 510.6 1257.5 513.1 1263.0 514.5 C 1268.5 515.9 1274.0 516.1 1278.0 516.6 C 1282.0 517.1 1284.4 518.0 1287.0 517.8 C 1289.6 517.6 1292.0 516.7 1293.6 515.4 C 1295.2 514.1 1295.6 511.5 1296.6 510.0 C 1297.6 508.5 1298.3 507.2 1299.6 506.4 C 1300.9 505.6 1303.0 505.6 1304.4 505.2 C 1305.8 504.8 1306.8 504.5 1308.0 503.7 C 1309.2 502.9 1310.5 501.3 1311.6 500.4 C 1312.6 499.4 1313.4 498.2 1314.3 498.0 C 1315.2 497.8 1316.0 498.8 1317.0 499.2 C 1318.0 499.6 1318.8 500.5 1320.0 500.4 C 1321.2 500.3 1322.8 499.2 1324.5 498.6 C 1326.2 498.0 1328.0 497.1 1330.5 496.8 C 1333.0 496.5 1336.7 496.0 1339.5 496.8 C 1342.3 497.6 1345.4 499.4 1347.6 501.9 C 1349.8 504.3 1351.4 507.6 1352.4 511.5 C 1353.4 515.4 1353.8 520.2 1353.6 525.0 C 1353.4 529.8 1352.8 535.2 1351.5 540.0 C 1350.2 544.8 1348.0 549.5 1345.5 553.5 C 1343.0 557.5 1340.0 561.5 1336.5 564.0 C 1333.0 566.5 1329.8 567.8 1324.5 568.8 C 1319.2 569.8 1340.8 569.8 1305.0 570.0 C 1269.2 570.2 1152.5 569.8 1110.0 570.0 C 1067.5 570.2 1064.5 570.2 1050.0 571.5 C 1035.5 572.8 1029.8 574.0 1023.0 577.5 C 1016.2 581.0 1013.5 586.2 1009.5 592.5 C 1005.5 598.8 1001.0 607.2 999.0 615.0 C 997.0 622.8 998.2 631.0 997.5 639.0 C 996.8 647.0 996.5 655.0 994.5 663.0 C 992.5 671.0 989.0 681.5 985.5 687.0 C 982.0 692.5 978.8 694.5 973.5 696.0 C 968.2 697.5 960.8 696.0 954.0 696.0 C 947.2 696.0 940.0 696.0 933.0 696.0 Z" fill="#E5E7EB" stroke="#D1D5DB" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="1212.8,440.4" fill="none" stroke="#BFE3F5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g stroke="#1F2328" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="1230.0" y1="540.0" x2="1179.5" y2="521.6" stroke-width="7"/>
+<line x1="1179.5" y1="521.6" x2="1212.8" y2="440.4" stroke-width="6"/>
+</g>
+<circle cx="1212.8" cy="440.4" r="60.0" fill="#EEF0F2" stroke="#9CA3AF" stroke-width="1.5"/>
+<circle cx="1212.8" cy="440.4" r="45.0" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.5"/>
+<circle cx="1212.8" cy="440.4" r="8.4" fill="#1F2328"/>
+<circle cx="1230.0" cy="540.0" r="9" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<circle cx="1179.5" cy="521.6" r="8" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<g stroke="#28A9E0" stroke-width="1" stroke-dasharray="3 4">
+<line x1="1230.0" y1="528.0" x2="1230.0" y2="349.4"/>
+<line x1="1212.8" y1="376.4" x2="1212.8" y2="349.4"/>
+</g>
+<g stroke="#28A9E0" stroke-width="1.4" stroke-linecap="round"><line x1="1212.8" y1="353.4" x2="1230.0" y2="353.4"/><line x1="1212.8" y1="347.4" x2="1212.8" y2="359.4"/><line x1="1230.0" y1="347.4" x2="1230.0" y2="359.4"/></g><text x="1242.0" y="359.4" font-family="Inter" font-size="17" font-weight="500" fill="#28A9E0" text-anchor="start" >shoulder moment arm 0.06 m</text>
+<g stroke="#28A9E0" stroke-width="1" stroke-dasharray="3 4">
+<line x1="1179.5" y1="511.6" x2="1179.5" y2="304.4"/>
+<line x1="1212.8" y1="345.4" x2="1212.8" y2="304.4"/>
+</g>
+<g stroke="#28A9E0" stroke-width="1.4" stroke-linecap="round"><line x1="1179.5" y1="308.4" x2="1212.8" y2="308.4"/><line x1="1179.5" y1="302.4" x2="1179.5" y2="314.4"/><line x1="1212.8" y1="302.4" x2="1212.8" y2="314.4"/></g><text x="1167.5" y="314.4" font-family="Inter" font-size="17" font-weight="500" fill="#28A9E0" text-anchor="end" >elbow moment arm 0.11 m</text>
+<text x="1510.0" y="96.0" font-family="Inter" font-size="22" font-weight="500" fill="#1F2328" text-anchor="end" style="font-variant-numeric:tabular-nums">1.31 s</text>
+<text x="1510.0" y="128.0" font-family="Inter" font-size="18" font-weight="400" fill="#6B7280" text-anchor="end" >chest touch</text>
+<line x1="880" y1="760" x2="1520" y2="760" stroke="#D1D5DB" stroke-width="1"/>
+<text x="880.0" y="790.0" font-family="Inter" font-size="15" font-weight="400" fill="#6B7280" text-anchor="start" >Bar height</text>
+<text x="880.0" y="824.0" font-family="Inter" font-size="24" font-weight="500" fill="#1F2328" text-anchor="start" style="font-variant-numeric:tabular-nums">0.00 m</text>
+<text x="1008.0" y="790.0" font-family="Inter" font-size="15" font-weight="400" fill="#6B7280" text-anchor="start" >Bar speed</text>
+<text x="1008.0" y="824.0" font-family="Inter" font-size="24" font-weight="500" fill="#1F2328" text-anchor="start" style="font-variant-numeric:tabular-nums">+0.01 m/s</text>
+<text x="1136.0" y="790.0" font-family="Inter" font-size="15" font-weight="400" fill="#6B7280" text-anchor="start" >Bar power</text>
+<text x="1136.0" y="824.0" font-family="Inter" font-size="24" font-weight="500" fill="#1F2328" text-anchor="start" style="font-variant-numeric:tabular-nums">14 W</text>
+<text x="1264.0" y="790.0" font-family="Inter" font-size="15" font-weight="400" fill="#6B7280" text-anchor="start" >Shoulder torque</text>
+<text x="1264.0" y="824.0" font-family="Inter" font-size="24" font-weight="500" fill="#1F2328" text-anchor="start" style="font-variant-numeric:tabular-nums">48 N m</text>
+<text x="1392.0" y="790.0" font-family="Inter" font-size="15" font-weight="400" fill="#6B7280" text-anchor="start" >Elbow torque</text>
+<text x="1392.0" y="824.0" font-family="Inter" font-size="24" font-weight="500" fill="#1F2328" text-anchor="start" style="font-variant-numeric:tabular-nums">136 N m</text>
+</svg>

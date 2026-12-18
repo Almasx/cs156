@@ -1,0 +1,12 @@
+flat barbell bench sets incl variants 748
+{'plain': 562, 'paused': 113, 'close_grip': 52, 'tempo': 21}
+plain barbell bench sets 562 sessions 161 2023-01-14 to 2026-10-08
+drop sets 53
+bench sets in sessions that also had a variant 3
+log ends 2026-10-08 ; A1 holdout starts 2026-07-05
+no session after 2026-10-08 so a holdout later than the A1 window is not possible, reuse the 2026-07-05 window
+dropped for no history (first bench session): 5
+         sets  sessions      start        end
+split                                        
+dev       512       147 2023-01-17 2026-06-22
+holdout    45        13 2026-07-06 2026-10-08

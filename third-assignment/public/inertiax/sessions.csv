@@ -1,0 +1,1789 @@
+session_id,athlete_id,exercise,day_index
+S00001,A005,Press Banca,0
+S00002,A005,Press Banca,0
+S00003,A004,Sentadilla,0
+S00004,A004,Sentadilla,0
+S00005,A004,Sentadilla,0
+S00006,A004,Sentadilla,0
+S00007,A005,Press Banca,6
+S00008,A005,Press Banca,6
+S00009,A003,Press Banca,0
+S00010,A003,Press Banca,0
+S00011,A014,Press Banca,0
+S00012,A016,Sentadilla,0
+S00013,A031,Press Banca,0
+S00014,A024,Press Banca,0
+S00015,A033,Press Banca,0
+S00016,A018,Press Banca,0
+S00017,A031,Press Banca,0
+S00018,A024,Press Banca,0
+S00019,A033,Press Banca,0
+S00020,A031,Press Banca,0
+S00021,A024,Press Banca,0
+S00022,A033,Press Banca,0
+S00023,A018,Press Banca,0
+S00024,A020,Press Banca,0
+S00025,A025,Press Banca,0
+S00026,A041,Press Banca,0
+S00027,A020,Press Banca,0
+S00028,A025,Press Banca,0
+S00029,A041,Press Banca,0
+S00030,A025,Press Banca,0
+S00031,A023,Press Banca,0
+S00032,A038,Press Banca,0
+S00033,A036,Press Banca,0
+S00034,A045,Press Banca,0
+S00035,A023,Press Banca,0
+S00036,A038,Press Banca,0
+S00037,A036,Press Banca,0
+S00038,A045,Press Banca,0
+S00039,A023,Press Banca,0
+S00040,A038,Press Banca,0
+S00041,A045,Press Banca,0
+S00042,A029,Press Banca,0
+S00043,A044,Press Banca,0
+S00044,A040,Press Banca,0
+S00045,A029,Press Banca,0
+S00046,A044,Press Banca,0
+S00047,A040,Press Banca,0
+S00048,A029,Press Banca,0
+S00049,A044,Press Banca,0
+S00050,A040,Press Banca,0
+S00051,A029,Press Banca,0
+S00052,A040,Press Banca,0
+S00053,A006,Press Banca,0
+S00054,A006,Press Banca,0
+S00055,A077,Sentadilla,0
+S00056,A023,Sentadilla,6
+S00057,A036,Sentadilla,6
+S00058,A042,Sentadilla,0
+S00059,A023,Sentadilla,6
+S00060,A036,Sentadilla,6
+S00061,A042,Sentadilla,0
+S00062,A023,Sentadilla,6
+S00063,A042,Sentadilla,0
+S00064,A018,Sentadilla,7
+S00065,A030,Sentadilla,0
+S00066,A033,Sentadilla,7
+S00067,A018,Sentadilla,7
+S00068,A030,Sentadilla,0
+S00069,A033,Sentadilla,7
+S00070,A018,Sentadilla,7
+S00071,A030,Sentadilla,0
+S00072,A033,Sentadilla,7
+S00073,A033,Sentadilla,7
+S00074,A020,Sentadilla,7
+S00075,A025,Sentadilla,7
+S00076,A032,Sentadilla,0
+S00077,A041,Sentadilla,7
+S00078,A020,Sentadilla,7
+S00079,A025,Sentadilla,7
+S00080,A032,Sentadilla,0
+S00081,A041,Sentadilla,7
+S00082,A020,Sentadilla,7
+S00083,A025,Sentadilla,7
+S00084,A032,Sentadilla,0
+S00085,A041,Sentadilla,7
+S00086,A017,Press Banca,0
+S00087,A017,Press Banca,0
+S00088,A017,Press Banca,0
+S00089,A017,Press Banca,0
+S00090,A017,Press Banca,0
+S00091,A017,Press Banca,0
+S00092,A017,Press Banca,0
+S00093,A017,Press Banca,0
+S00094,A017,Press Banca,0
+S00095,A017,Press Banca,0
+S00096,A029,Sentadilla,7
+S00097,A038,Sentadilla,7
+S00098,A027,Sentadilla,0
+S00099,A022,Sentadilla,0
+S00100,A029,Sentadilla,7
+S00101,A038,Sentadilla,7
+S00102,A027,Sentadilla,0
+S00103,A022,Sentadilla,0
+S00104,A029,Sentadilla,7
+S00105,A038,Sentadilla,7
+S00106,A027,Sentadilla,0
+S00107,A027,Sentadilla,0
+S00108,A022,Sentadilla,0
+S00109,A029,Sentadilla,7
+S00110,A039,Sentadilla,0
+S00111,A019,Sentadilla,0
+S00112,A037,Sentadilla,0
+S00113,A048,Sentadilla,0
+S00114,A035,Sentadilla,0
+S00115,A045,Sentadilla,7
+S00116,A034,Sentadilla,0
+S00117,A039,Sentadilla,0
+S00118,A019,Sentadilla,0
+S00119,A037,Sentadilla,0
+S00120,A048,Sentadilla,0
+S00121,A035,Sentadilla,0
+S00122,A045,Sentadilla,7
+S00123,A039,Sentadilla,0
+S00124,A019,Sentadilla,0
+S00125,A037,Sentadilla,0
+S00126,A048,Sentadilla,0
+S00127,A035,Sentadilla,0
+S00128,A045,Sentadilla,7
+S00129,A046,Sentadilla,0
+S00130,A031,Sentadilla,7
+S00131,A049,Sentadilla,0
+S00132,A046,Sentadilla,0
+S00133,A031,Sentadilla,7
+S00134,A049,Sentadilla,0
+S00135,A046,Sentadilla,0
+S00136,A031,Sentadilla,7
+S00137,A049,Sentadilla,0
+S00138,A048,Sentadilla,0
+S00139,A034,Sentadilla,0
+S00140,A050,Hip Thrust,0
+S00141,A050,Hip Thrust,0
+S00142,A050,Hip Thrust,0
+S00143,A051,Hip Thrust,0
+S00144,A053,Hip Thrust,0
+S00145,A052,Hip Thrust,0
+S00146,A054,Hip Thrust,0
+S00147,A055,Hip Thrust,0
+S00148,A056,Hip Thrust,0
+S00149,A056,Hip Thrust,0
+S00150,A051,Hip Thrust,0
+S00151,A053,Hip Thrust,0
+S00152,A052,Hip Thrust,0
+S00153,A054,Hip Thrust,0
+S00154,A055,Hip Thrust,0
+S00155,A051,Hip Thrust,0
+S00156,A052,Hip Thrust,0
+S00157,A055,Hip Thrust,0
+S00158,A057,Hip Thrust,0
+S00159,A058,Hip Thrust,0
+S00160,A058,Hip Thrust,0
+S00161,A059,Hip Thrust,0
+S00162,A055,Hip Thrust,0
+S00163,A052,Hip Thrust,0
+S00164,A055,Hip Thrust,0
+S00165,A060,Press Banca,0
+S00166,A060,Press Banca,0
+S00167,A060,Press Banca,0
+S00168,A060,Press Banca,0
+S00169,A060,Press Banca,0
+S00170,A060,Sentadilla,0
+S00171,A060,Sentadilla,0
+S00172,A060,Sentadilla,0
+S00173,A060,Sentadilla,0
+S00174,A060,Sentadilla,0
+S00175,A060,Sentadilla,0
+S00176,A060,Sentadilla,0
+S00177,A027,Press Banca,7
+S00178,A034,Press Banca,7
+S00179,A032,Press Banca,7
+S00180,A043,Press Banca,0
+S00181,A032,Press Banca,7
+S00182,A034,Press Banca,7
+S00183,A032,Press Banca,7
+S00184,A043,Press Banca,0
+S00185,A027,Press Banca,7
+S00186,A034,Press Banca,7
+S00187,A032,Press Banca,7
+S00188,A043,Press Banca,0
+S00189,A048,Press Banca,7
+S00190,A043,Press Banca,0
+S00191,A048,Press Banca,7
+S00192,A042,Press Banca,7
+S00193,A028,Press Banca,0
+S00194,A026,Press Banca,0
+S00195,A022,Press Banca,7
+S00196,A048,Press Banca,7
+S00197,A042,Press Banca,7
+S00198,A028,Press Banca,0
+S00199,A026,Press Banca,0
+S00200,A022,Press Banca,7
+S00201,A042,Press Banca,7
+S00202,A022,Press Banca,7
+S00203,A026,Press Banca,0
+S00204,A039,Press Banca,7
+S00205,A019,Press Banca,7
+S00206,A037,Press Banca,7
+S00207,A035,Press Banca,7
+S00208,A030,Press Banca,7
+S00209,A039,Press Banca,7
+S00210,A019,Press Banca,7
+S00211,A037,Press Banca,7
+S00212,A035,Press Banca,7
+S00213,A030,Press Banca,7
+S00214,A039,Press Banca,7
+S00215,A019,Press Banca,7
+S00216,A037,Press Banca,7
+S00217,A035,Press Banca,7
+S00218,A030,Press Banca,7
+S00219,A061,Sentadilla,0
+S00220,A061,Sentadilla,0
+S00221,A063,Press Banca,0
+S00222,A078,Press Banca,0
+S00223,A078,Press Banca,0
+S00224,A078,Press Banca,0
+S00225,A078,custom,0
+S00226,A078,custom,0
+S00227,A017,custom,13
+S00228,A017,custom,13
+S00229,A017,custom,13
+S00230,A017,custom,13
+S00231,A017,custom,13
+S00232,A065,Press Banca,0
+S00233,A077,Press Banca,18
+S00234,A077,Press Banca,18
+S00235,A077,Press Banca,18
+S00236,A078,Press Banca,3
+S00237,A077,Press Banca,18
+S00238,A083,Sentadilla,0
+S00239,A083,Sentadilla,0
+S00240,A083,Sentadilla,0
+S00241,A083,Sentadilla,0
+S00242,A083,Sentadilla,0
+S00243,A083,Sentadilla,0
+S00244,A083,Sentadilla,0
+S00245,A083,Sentadilla,0
+S00246,A083,Sentadilla,0
+S00247,A083,Sentadilla,0
+S00248,A083,Sentadilla,0
+S00249,A083,Sentadilla,0
+S00250,A083,Sentadilla,0
+S00251,A083,Sentadilla,0
+S00252,A083,Sentadilla,0
+S00253,A083,Sentadilla,0
+S00254,A083,Sentadilla,0
+S00255,A083,Sentadilla,0
+S00256,A083,Sentadilla,0
+S00257,A083,Sentadilla,0
+S00258,A083,Press Banca,0
+S00259,A082,Press Banca,0
+S00260,A085,Press Banca,0
+S00261,A085,Press Banca,0
+S00262,A085,Press Banca,0
+S00263,A085,Press Banca,0
+S00264,A028,Peso Muerto,13
+S00265,A019,Peso Muerto,20
+S00266,A034,Peso Muerto,20
+S00267,A026,Peso Muerto,13
+S00268,A028,Peso Muerto,13
+S00269,A019,Peso Muerto,21
+S00270,A034,Peso Muerto,20
+S00271,A026,Peso Muerto,13
+S00272,A028,Peso Muerto,13
+S00273,A019,Peso Muerto,21
+S00274,A034,Peso Muerto,21
+S00275,A026,Peso Muerto,13
+S00276,A026,Peso Muerto,13
+S00277,A029,Peso Muerto,28
+S00278,A043,Peso Muerto,14
+S00279,A045,Peso Muerto,28
+S00280,A048,Peso Muerto,21
+S00281,A029,Peso Muerto,28
+S00282,A043,Peso Muerto,14
+S00283,A045,Peso Muerto,28
+S00284,A048,Peso Muerto,21
+S00285,A029,Peso Muerto,28
+S00286,A043,Peso Muerto,14
+S00287,A045,Peso Muerto,28
+S00288,A048,Peso Muerto,21
+S00289,A038,Peso Muerto,28
+S00290,A023,Peso Muerto,28
+S00291,A041,Peso Muerto,28
+S00292,A035,Peso Muerto,21
+S00293,A038,Peso Muerto,28
+S00294,A023,Peso Muerto,28
+S00295,A023,Peso Muerto,28
+S00296,A041,Peso Muerto,28
+S00297,A035,Peso Muerto,21
+S00298,A038,Peso Muerto,28
+S00299,A023,Peso Muerto,28
+S00300,A041,Peso Muerto,28
+S00301,A035,Peso Muerto,21
+S00302,A020,Peso Muerto,28
+S00303,A036,Peso Muerto,28
+S00304,A033,Peso Muerto,29
+S00305,A042,Peso Muerto,21
+S00306,A020,Peso Muerto,29
+S00307,A036,Peso Muerto,28
+S00308,A033,Peso Muerto,29
+S00309,A042,Peso Muerto,21
+S00310,A020,Peso Muerto,29
+S00311,A036,Peso Muerto,28
+S00312,A033,Peso Muerto,29
+S00313,A042,Peso Muerto,21
+S00314,A027,Peso Muerto,21
+S00315,A032,Peso Muerto,21
+S00316,A046,Peso Muerto,21
+S00317,A027,Peso Muerto,21
+S00318,A032,Peso Muerto,21
+S00319,A046,Peso Muerto,21
+S00320,A027,Peso Muerto,21
+S00321,A032,Peso Muerto,21
+S00322,A046,Peso Muerto,21
+S00323,A025,Peso Muerto,29
+S00324,A030,Peso Muerto,22
+S00325,A018,Peso Muerto,29
+S00326,A039,Peso Muerto,21
+S00327,A031,Peso Muerto,29
+S00328,A044,Peso Muerto,28
+S00329,A022,Peso Muerto,21
+S00330,A025,Peso Muerto,29
+S00331,A030,Peso Muerto,22
+S00332,A018,Peso Muerto,29
+S00333,A039,Peso Muerto,21
+S00334,A031,Peso Muerto,29
+S00335,A044,Peso Muerto,28
+S00336,A022,Peso Muerto,21
+S00337,A025,Peso Muerto,29
+S00338,A030,Peso Muerto,22
+S00339,A039,Peso Muerto,21
+S00340,A018,Peso Muerto,29
+S00341,A044,Peso Muerto,28
+S00342,A031,Peso Muerto,29
+S00343,A022,Peso Muerto,21
+S00344,A088,Peso Muerto,0
+S00345,A089,Peso Muerto,0
+S00346,A091,Press Banca,0
+S00347,A091,Press Banca,0
+S00348,A091,Press Banca,0
+S00349,A091,Press Banca,0
+S00350,A091,Press Banca,0
+S00351,A092,Press Militar,0
+S00352,A092,Press Militar,0
+S00353,A092,Sentadilla,0
+S00354,A095,Sentadilla,0
+S00355,A095,Sentadilla,0
+S00356,A095,Sentadilla,0
+S00357,A096,Peso Muerto,0
+S00358,A096,Peso Muerto,0
+S00359,A096,Peso Muerto,0
+S00360,A096,Peso Muerto,0
+S00361,A097,Peso Muerto,0
+S00362,A097,Peso Muerto,0
+S00363,A117,Sentadilla,0
+S00364,A118,Dominada,0
+S00365,A119,Dominada,0
+S00366,A121,Press Banca,0
+S00367,A121,Press Banca,0
+S00368,A121,Press Banca,0
+S00369,A120,Press Banca,0
+S00370,A123,Press Banca,0
+S00371,A122,Sentadilla,0
+S00372,A122,Sentadilla,0
+S00373,A125,Peso Muerto,0
+S00374,A125,Sentadilla,0
+S00375,A125,Press Banca,0
+S00376,A126,Press Banca,0
+S00377,A126,Press Banca,0
+S00378,A126,Press Banca,0
+S00379,A126,Press Banca,0
+S00380,A126,Press Militar,0
+S00381,A126,Press Militar,0
+S00382,A126,Press Militar,0
+S00383,A126,Remo,0
+S00384,A126,Remo,0
+S00385,A126,Remo,0
+S00386,A126,Remo,0
+S00387,A126,Sentadilla,0
+S00388,A126,Sentadilla,0
+S00389,A126,Sentadilla,0
+S00390,A126,Hip Thrust,0
+S00391,A126,Hip Thrust,0
+S00392,A126,Hip Thrust,0
+S00393,A126,Peso Muerto,0
+S00394,A126,Peso Muerto,0
+S00395,A126,Peso Muerto,0
+S00396,A133,Press Banca,0
+S00397,A133,Press Banca,0
+S00398,A134,Press Banca,0
+S00399,A134,Press Banca,0
+S00400,A121,Press Banca,5
+S00401,A121,Press Banca,5
+S00402,A120,Press Banca,5
+S00403,A084,Peso Muerto,0
+S00404,A136,Press Banca,0
+S00405,A136,Press Banca,0
+S00406,A136,Press Banca,0
+S00407,A136,Press Militar,0
+S00408,A136,Press Militar,0
+S00409,A136,Press Militar,0
+S00410,A136,Remo,0
+S00411,A136,Remo,0
+S00412,A136,Remo,0
+S00413,A136,Remo,0
+S00414,A136,Sentadilla,0
+S00415,A136,Sentadilla,0
+S00416,A136,Sentadilla,0
+S00417,A136,Hip Thrust,0
+S00418,A136,Hip Thrust,0
+S00419,A136,Hip Thrust,0
+S00420,A136,Peso Muerto,0
+S00421,A136,Peso Muerto,0
+S00422,A136,Peso Muerto,0
+S00423,A136,Peso Muerto,0
+S00424,A140,Peso Muerto,0
+S00425,A140,Peso Muerto,0
+S00426,A140,Sentadilla,0
+S00427,A140,Sentadilla,0
+S00428,A140,Sentadilla,0
+S00429,A140,Press Banca,0
+S00430,A140,Press Banca,0
+S00431,A087,Peso Muerto,0
+S00432,A087,Sentadilla,0
+S00433,A087,Sentadilla,0
+S00434,A087,Sentadilla,0
+S00435,A087,Press Banca,0
+S00436,A087,Press Banca,0
+S00437,A145,Sentadilla,0
+S00438,A144,Sentadilla,0
+S00439,A144,Sentadilla,0
+S00440,A143,Sentadilla,0
+S00441,A144,Sentadilla,0
+S00442,A144,Sentadilla,0
+S00443,A143,Sentadilla,0
+S00444,A145,Sentadilla,0
+S00445,A144,Sentadilla,0
+S00446,A145,Press Banca,0
+S00447,A144,Press Banca,0
+S00448,A143,Press Banca,0
+S00449,A144,Press Banca,0
+S00450,A143,Press Banca,0
+S00451,A145,Press Banca,0
+S00452,A144,Press Banca,0
+S00453,A143,Press Banca,0
+S00454,A143,Sentadilla,0
+S00455,A147,Sentadilla,0
+S00456,A148,Sentadilla,0
+S00457,A148,Sentadilla,0
+S00458,A147,Sentadilla,0
+S00459,A147,Sentadilla,0
+S00460,A146,Sentadilla,0
+S00461,A147,Sentadilla,0
+S00462,A146,Sentadilla,0
+S00463,A146,Sentadilla,0
+S00464,A147,Sentadilla,0
+S00465,A147,Sentadilla,0
+S00466,A147,Sentadilla,0
+S00467,A146,Sentadilla,0
+S00468,A148,Sentadilla,0
+S00469,A147,Sentadilla,0
+S00470,A146,Sentadilla,0
+S00471,A148,Sentadilla,0
+S00472,A149,Sentadilla,0
+S00473,A149,Sentadilla,0
+S00474,A151,Sentadilla,0
+S00475,A150,Sentadilla,0
+S00476,A149,Sentadilla,0
+S00477,A150,Sentadilla,0
+S00478,A150,Sentadilla,0
+S00479,A149,Sentadilla,0
+S00480,A150,Sentadilla,0
+S00481,A150,Sentadilla,0
+S00482,A149,Sentadilla,0
+S00483,A151,Sentadilla,0
+S00484,A150,Sentadilla,0
+S00485,A149,Sentadilla,0
+S00486,A151,Sentadilla,0
+S00487,A150,Sentadilla,0
+S00488,A150,Sentadilla,0
+S00489,A150,Sentadilla,0
+S00490,A152,Sentadilla,0
+S00491,A154,Sentadilla,0
+S00492,A153,Sentadilla,0
+S00493,A141,custom,0
+S00494,A141,custom,0
+S00495,A141,custom,0
+S00496,A152,Sentadilla,0
+S00497,A154,Sentadilla,0
+S00498,A153,Sentadilla,0
+S00499,A152,Sentadilla,0
+S00500,A154,Sentadilla,0
+S00501,A152,Sentadilla,0
+S00502,A152,Sentadilla,0
+S00503,A153,Sentadilla,0
+S00504,A152,Sentadilla,0
+S00505,A152,Sentadilla,0
+S00506,A142,Sentadilla,0
+S00507,A157,Peso Muerto,0
+S00508,A155,Sentadilla,0
+S00509,A155,Sentadilla,0
+S00510,A157,Peso Muerto,0
+S00511,A156,Sentadilla,0
+S00512,A156,Sentadilla,0
+S00513,A142,Sentadilla,0
+S00514,A142,Sentadilla,0
+S00515,A155,Sentadilla,0
+S00516,A155,Sentadilla,0
+S00517,A157,Sentadilla,0
+S00518,A156,Sentadilla,0
+S00519,A156,Sentadilla,0
+S00520,A157,Sentadilla,0
+S00521,A142,Sentadilla,0
+S00522,A155,Sentadilla,0
+S00523,A155,Sentadilla,0
+S00524,A156,Sentadilla,0
+S00525,A156,Sentadilla,0
+S00526,A156,Sentadilla,0
+S00527,A142,Sentadilla,0
+S00528,A157,Press Banca,0
+S00529,A157,Press Banca,0
+S00530,A157,Press Banca,0
+S00531,A157,Press Banca,0
+S00532,A142,Sentadilla,0
+S00533,A142,Sentadilla,0
+S00534,A157,Press Banca,0
+S00535,A142,Sentadilla,0
+S00536,A142,Sentadilla,0
+S00537,A155,Sentadilla,0
+S00538,A155,Sentadilla,0
+S00539,A156,Sentadilla,0
+S00540,A156,Sentadilla,0
+S00541,A155,Sentadilla,0
+S00542,A155,Sentadilla,0
+S00543,A156,Sentadilla,0
+S00544,A156,Sentadilla,0
+S00545,A155,Sentadilla,0
+S00546,A155,Sentadilla,0
+S00547,A156,Sentadilla,0
+S00548,A155,Sentadilla,0
+S00549,A155,Sentadilla,0
+S00550,A156,Sentadilla,0
+S00551,A156,Sentadilla,0
+S00552,A155,Sentadilla,0
+S00553,A156,Sentadilla,0
+S00554,A082,Peso Muerto,25
+S00555,A218,Press Banca,0
+S00556,A218,Press Banca,0
+S00557,A218,Press Banca,0
+S00558,A218,Press Banca,0
+S00559,A218,Press Banca,0
+S00560,A160,Peso Muerto,0
+S00561,A160,Peso Muerto,0
+S00562,A160,Peso Muerto,0
+S00563,A160,Peso Muerto,0
+S00564,A160,Peso Muerto,0
+S00565,A160,Peso Muerto,0
+S00566,A160,Peso Muerto,0
+S00567,A160,Peso Muerto,0
+S00568,A160,Peso Muerto,0
+S00569,A160,Peso Muerto,0
+S00570,A160,Peso Muerto,0
+S00571,A160,Press Banca,0
+S00572,A160,Press Banca,0
+S00573,A158,custom,0
+S00574,A158,custom,0
+S00575,A158,custom,0
+S00576,A158,Dominada,0
+S00577,A162,Sentadilla,0
+S00578,A161,Sentadilla,0
+S00579,A162,Sentadilla,0
+S00580,A161,Sentadilla,0
+S00581,A161,Sentadilla,0
+S00582,A162,Sentadilla,0
+S00583,A161,Sentadilla,0
+S00584,A162,Sentadilla,0
+S00585,A161,Sentadilla,0
+S00586,A162,Sentadilla,0
+S00587,A166,Sentadilla,0
+S00588,A166,Press Banca,0
+S00589,A169,Sentadilla,0
+S00590,A169,Remo,0
+S00591,A170,Press Banca,0
+S00592,A170,Press Banca,0
+S00593,A159,Dominada,0
+S00594,A142,Sentadilla,6
+S00595,A142,Sentadilla,6
+S00596,A145,Sentadilla,7
+S00597,A151,Sentadilla,6
+S00598,A153,Sentadilla,6
+S00599,A153,Sentadilla,6
+S00600,A148,Sentadilla,7
+S00601,A147,Sentadilla,7
+S00602,A147,Sentadilla,7
+S00603,A142,Sentadilla,6
+S00604,A174,Sentadilla,0
+S00605,A155,Sentadilla,6
+S00606,A144,Sentadilla,7
+S00607,A156,Sentadilla,6
+S00608,A145,Sentadilla,7
+S00609,A145,Sentadilla,7
+S00610,A151,Sentadilla,6
+S00611,A173,Sentadilla,0
+S00612,A147,Sentadilla,7
+S00613,A147,Sentadilla,7
+S00614,A142,Sentadilla,6
+S00615,A142,Sentadilla,6
+S00616,A155,Sentadilla,6
+S00617,A156,Sentadilla,6
+S00618,A148,Sentadilla,7
+S00619,A144,Sentadilla,7
+S00620,A144,Sentadilla,7
+S00621,A174,Sentadilla,0
+S00622,A174,Sentadilla,0
+S00623,A145,Sentadilla,7
+S00624,A151,Sentadilla,7
+S00625,A147,Sentadilla,7
+S00626,A142,Sentadilla,6
+S00627,A142,Sentadilla,6
+S00628,A155,Sentadilla,6
+S00629,A144,Sentadilla,7
+S00630,A148,Sentadilla,7
+S00631,A156,Sentadilla,6
+S00632,A173,Sentadilla,0
+S00633,A173,Sentadilla,0
+S00634,A145,Sentadilla,7
+S00635,A170,Sentadilla,1
+S00636,A170,Press Banca,2
+S00637,A170,Sentadilla,3
+S00638,A170,Press Banca,5
+S00639,A177,Sentadilla,0
+S00640,A177,Sentadilla,0
+S00641,A177,Sentadilla,0
+S00642,A177,Sentadilla,0
+S00643,A158,custom,10
+S00644,A178,Sentadilla,0
+S00645,A179,Sentadilla,0
+S00646,A177,Peso Muerto,1
+S00647,A170,Sentadilla,8
+S00648,A162,Peso Muerto,9
+S00649,A162,Peso Muerto,9
+S00650,A183,Peso Muerto,0
+S00651,A162,Peso Muerto,9
+S00652,A145,Peso Muerto,14
+S00653,A183,Peso Muerto,0
+S00654,A183,Peso Muerto,0
+S00655,A142,Peso Muerto,13
+S00656,A149,Peso Muerto,13
+S00657,A174,Peso Muerto,6
+S00658,A144,Peso Muerto,14
+S00659,A144,Peso Muerto,14
+S00660,A147,Peso Muerto,14
+S00661,A182,Peso Muerto,0
+S00662,A151,Peso Muerto,13
+S00663,A174,Peso Muerto,6
+S00664,A154,Peso Muerto,13
+S00665,A181,Peso Muerto,0
+S00666,A184,Peso Muerto,0
+S00667,A185,Peso Muerto,0
+S00668,A147,Peso Muerto,14
+S00669,A144,Peso Muerto,14
+S00670,A149,Peso Muerto,13
+S00671,A182,Peso Muerto,0
+S00672,A174,Peso Muerto,7
+S00673,A183,Peso Muerto,0
+S00674,A151,Peso Muerto,13
+S00675,A154,Peso Muerto,13
+S00676,A154,Peso Muerto,13
+S00677,A184,Peso Muerto,0
+S00678,A142,Peso Muerto,13
+S00679,A147,Peso Muerto,14
+S00680,A144,Peso Muerto,14
+S00681,A145,Peso Muerto,14
+S00682,A145,Peso Muerto,14
+S00683,A145,Peso Muerto,14
+S00684,A162,Peso Muerto,9
+S00685,A145,Peso Muerto,14
+S00686,A174,Peso Muerto,7
+S00687,A174,Peso Muerto,7
+S00688,A144,Peso Muerto,14
+S00689,A183,Peso Muerto,0
+S00690,A147,Peso Muerto,14
+S00691,A184,Peso Muerto,0
+S00692,A149,Peso Muerto,14
+S00693,A181,Peso Muerto,0
+S00694,A182,Peso Muerto,0
+S00695,A185,Peso Muerto,0
+S00696,A151,Peso Muerto,14
+S00697,A162,Peso Muerto,9
+S00698,A142,Peso Muerto,13
+S00699,A147,Peso Muerto,14
+S00700,A147,Peso Muerto,14
+S00701,A147,Peso Muerto,14
+S00702,A183,Peso Muerto,0
+S00703,A183,Peso Muerto,0
+S00704,A174,Peso Muerto,7
+S00705,A174,Peso Muerto,7
+S00706,A144,Peso Muerto,14
+S00707,A144,Peso Muerto,14
+S00708,A145,Peso Muerto,14
+S00709,A149,Peso Muerto,14
+S00710,A181,Peso Muerto,0
+S00711,A181,Peso Muerto,0
+S00712,A182,Peso Muerto,0
+S00713,A182,Peso Muerto,0
+S00714,A183,Peso Muerto,0
+S00715,A184,Peso Muerto,0
+S00716,A184,Peso Muerto,0
+S00717,A144,Peso Muerto,14
+S00718,A144,Peso Muerto,14
+S00719,A181,Peso Muerto,0
+S00720,A147,Peso Muerto,14
+S00721,A149,Peso Muerto,14
+S00722,A142,Peso Muerto,13
+S00723,A174,Peso Muerto,7
+S00724,A174,Peso Muerto,7
+S00725,A145,Peso Muerto,14
+S00726,A162,Peso Muerto,9
+S00727,A142,Peso Muerto,13
+S00728,A142,Peso Muerto,13
+S00729,A184,Peso Muerto,0
+S00730,A162,Peso Muerto,9
+S00731,A158,Fondos,11
+S00732,A158,Fondos,11
+S00733,A170,Press Banca,10
+S00734,A158,Sentadilla,13
+S00735,A158,custom,13
+S00736,A158,custom,13
+S00737,A186,Press Banca,0
+S00738,A186,Press Banca,0
+S00739,A186,Press Banca,0
+S00740,A186,Press Banca,0
+S00741,A170,Sentadilla,11
+S00742,A158,custom,14
+S00743,A158,Dominada,14
+S00744,A158,Fondos,15
+S00745,A190,Sentadilla,0
+S00746,A190,Sentadilla,0
+S00747,A190,Sentadilla,0
+S00748,A190,Sentadilla,0
+S00749,A186,Press Militar,1
+S00750,A186,Press Militar,1
+S00751,A170,Press Banca,13
+S00752,A194,Sentadilla,0
+S00753,A194,Sentadilla,0
+S00754,A195,Sentadilla,0
+S00755,A195,Sentadilla,0
+S00756,A195,Sentadilla,0
+S00757,A195,Sentadilla,0
+S00758,A196,Sentadilla,0
+S00759,A196,Sentadilla,0
+S00760,A196,Sentadilla,0
+S00761,A196,Sentadilla,0
+S00762,A196,Sentadilla,0
+S00763,A196,Sentadilla,0
+S00764,A196,Sentadilla,0
+S00765,A197,Sentadilla,0
+S00766,A197,Sentadilla,0
+S00767,A197,Peso Muerto,0
+S00768,A198,Sentadilla,0
+S00769,A198,Sentadilla,0
+S00770,A198,Sentadilla,0
+S00771,A198,Sentadilla,0
+S00772,A198,Sentadilla,0
+S00773,A199,custom,0
+S00774,A200,custom,0
+S00775,A194,Press Banca,0
+S00776,A194,Press Banca,0
+S00777,A194,Press Banca,0
+S00778,A194,Press Banca,0
+S00779,A194,Press Banca,0
+S00780,A195,Press Banca,0
+S00781,A195,Press Banca,1
+S00782,A195,Press Banca,1
+S00783,A195,Press Banca,1
+S00784,A191,Sentadilla,0
+S00785,A195,Press Banca,1
+S00786,A195,Press Banca,1
+S00787,A201,Sentadilla,0
+S00788,A201,Sentadilla,0
+S00789,A201,Sentadilla,0
+S00790,A201,Sentadilla,0
+S00791,A201,Sentadilla,0
+S00792,A201,Sentadilla,0
+S00793,A196,Press Banca,0
+S00794,A196,Press Banca,0
+S00795,A196,Press Banca,1
+S00796,A196,Press Banca,1
+S00797,A196,Press Banca,1
+S00798,A202,Press Banca,0
+S00799,A202,Press Banca,0
+S00800,A202,Press Banca,0
+S00801,A202,Press Banca,0
+S00802,A202,Press Banca,0
+S00803,A202,Press Banca,0
+S00804,A206,Press Banca,0
+S00805,A206,Press Banca,0
+S00806,A206,Press Banca,0
+S00807,A206,Press Banca,0
+S00808,A158,Sentadilla,17
+S00809,A205,Press Banca,0
+S00810,A205,Press Banca,0
+S00811,A205,Press Banca,0
+S00812,A205,Press Banca,0
+S00813,A205,Sentadilla,0
+S00814,A205,Sentadilla,0
+S00815,A205,Sentadilla,0
+S00816,A205,Sentadilla,0
+S00817,A198,Remo,0
+S00818,A198,Press Banca,0
+S00819,A198,Press Banca,0
+S00820,A198,Press Banca,0
+S00821,A198,Peso Muerto,0
+S00822,A198,Peso Muerto,0
+S00823,A198,Peso Muerto,0
+S00824,A198,Sentadilla,0
+S00825,A198,Sentadilla,0
+S00826,A198,Sentadilla,0
+S00827,A205,Sentadilla,0
+S00828,A205,Sentadilla,0
+S00829,A205,Sentadilla,0
+S00830,A205,Sentadilla,0
+S00831,A206,Sentadilla,0
+S00832,A193,Press Banca,0
+S00833,A193,Press Banca,0
+S00834,A193,Press Banca,0
+S00835,A193,Press Banca,0
+S00836,A193,Press Banca,0
+S00837,A193,Press Banca,0
+S00838,A193,Press Banca,0
+S00839,A193,Press Banca,0
+S00840,A193,Press Banca,0
+S00841,A193,Press Banca,0
+S00842,A193,Press Banca,0
+S00843,A193,Press Banca,0
+S00844,A193,Press Banca,0
+S00845,A193,Press Banca,0
+S00846,A207,Sentadilla,0
+S00847,A207,Sentadilla,0
+S00848,A207,Sentadilla,0
+S00849,A208,Sentadilla,0
+S00850,A208,Sentadilla,0
+S00851,A208,Sentadilla,0
+S00852,A208,Sentadilla,0
+S00853,A208,Sentadilla,0
+S00854,A207,Sentadilla,0
+S00855,A207,Sentadilla,0
+S00856,A207,Sentadilla,0
+S00857,A207,Press Banca,0
+S00858,A207,Press Banca,0
+S00859,A207,Press Banca,0
+S00860,A207,Press Banca,0
+S00861,A207,Press Banca,0
+S00862,A207,Press Banca,0
+S00863,A207,Press Banca,0
+S00864,A207,Press Banca,0
+S00865,A210,Press Banca,0
+S00866,A211,Press Banca,0
+S00867,A211,Press Banca,0
+S00868,A212,Peso Muerto,0
+S00869,A212,Peso Muerto,0
+S00870,A212,Peso Muerto,0
+S00871,A212,Press Militar,0
+S00872,A212,Press Militar,0
+S00873,A212,Press Militar,0
+S00874,A212,Hip Thrust,0
+S00875,A159,Dominada,15
+S00876,A159,Dominada,15
+S00877,A192,Sentadilla,0
+S00878,A220,Dominada,0
+S00879,A220,Dominada,0
+S00880,A220,Dominada,0
+S00881,A221,Press Banca,0
+S00882,A221,Press Banca,0
+S00883,A221,Press Banca,0
+S00884,A186,Sentadilla,8
+S00885,A198,Sentadilla,6
+S00886,A207,Press Banca,4
+S00887,A207,Press Banca,4
+S00888,A207,Press Militar,4
+S00889,A207,Press Militar,4
+S00890,A207,Press Militar,4
+S00891,A207,Press Militar,4
+S00892,A207,Press Militar,4
+S00893,A207,Press Militar,4
+S00894,A207,Press Militar,4
+S00895,A207,Press Militar,4
+S00896,A207,Press Militar,4
+S00897,A207,Press Militar,4
+S00898,A207,Press Militar,4
+S00899,A207,Press Militar,4
+S00900,A207,Sentadilla,5
+S00901,A220,Press Banca,1
+S00902,A223,Press Banca,0
+S00903,A141,Dominada,26
+S00904,A195,Press Banca,7
+S00905,A195,Press Banca,7
+S00906,A195,Press Banca,7
+S00907,A195,Press Banca,7
+S00908,A195,Press Banca,7
+S00909,A195,Press Banca,7
+S00910,A195,Press Banca,7
+S00911,A195,Press Banca,7
+S00912,A189,Sentadilla,0
+S00913,A189,Sentadilla,0
+S00914,A189,Sentadilla,0
+S00915,A223,Sentadilla,0
+S00916,A195,Press Banca,7
+S00917,A195,Press Banca,7
+S00918,A220,Sentadilla,2
+S00919,A225,Peso Muerto,0
+S00920,A220,Peso Muerto,2
+S00921,A223,Peso Muerto,1
+S00922,A223,Peso Muerto,1
+S00923,A201,Press Banca,7
+S00924,A201,Press Banca,7
+S00925,A201,Press Banca,7
+S00926,A201,Press Banca,7
+S00927,A201,Press Banca,7
+S00928,A232,Peso Muerto,0
+S00929,A201,Press Banca,7
+S00930,A232,Peso Muerto,0
+S00931,A232,Peso Muerto,0
+S00932,A232,Peso Muerto,0
+S00933,A232,Peso Muerto,0
+S00934,A232,Peso Muerto,0
+S00935,A232,Peso Muerto,0
+S00936,A232,Peso Muerto,0
+S00937,A232,Peso Muerto,0
+S00938,A232,Peso Muerto,0
+S00939,A232,Peso Muerto,0
+S00940,A232,Peso Muerto,0
+S00941,A232,Peso Muerto,0
+S00942,A232,Sentadilla,0
+S00943,A232,Sentadilla,0
+S00944,A232,Sentadilla,0
+S00945,A232,Sentadilla,0
+S00946,A232,Sentadilla,0
+S00947,A232,Sentadilla,0
+S00948,A232,Sentadilla,0
+S00949,A232,Sentadilla,0
+S00950,A232,Sentadilla,0
+S00951,A211,Press Banca,6
+S00952,A233,Press Banca,0
+S00953,A233,Press Banca,0
+S00954,A223,Sentadilla,3
+S00955,A223,Press Banca,3
+S00956,A223,Press Banca,3
+S00957,A213,Sentadilla,0
+S00958,A213,Sentadilla,0
+S00959,A213,Sentadilla,0
+S00960,A213,Sentadilla,0
+S00961,A213,Sentadilla,0
+S00962,A213,Sentadilla,0
+S00963,A236,Sentadilla,0
+S00964,A236,Sentadilla,0
+S00965,A236,Sentadilla,0
+S00966,A236,Press Banca,0
+S00967,A236,Hip Thrust,0
+S00968,A236,Press Militar,0
+S00969,A236,Press Militar,0
+S00970,A137,Sentadilla,0
+S00971,A137,Sentadilla,0
+S00972,A137,Press Banca,0
+S00973,A220,Press Banca,8
+S00974,A137,Press Militar,1
+S00975,A137,Press Militar,1
+S00976,A137,Hip Thrust,1
+S00977,A138,Sentadilla,0
+S00978,A138,Press Militar,0
+S00979,A138,Press Militar,0
+S00980,A223,Sentadilla,7
+S00981,A138,Hip Thrust,0
+S00982,A138,Hip Thrust,0
+S00983,A223,Sentadilla,7
+S00984,A138,Press Banca,0
+S00985,A239,Sentadilla,0
+S00986,A239,Sentadilla,0
+S00987,A240,Sentadilla,0
+S00988,A240,Sentadilla,0
+S00989,A240,Sentadilla,0
+S00990,A141,Dominada,33
+S00991,A242,Press Banca,0
+S00992,A241,Sentadilla,0
+S00993,A239,Sentadilla,0
+S00994,A207,Press Banca,13
+S00995,A207,Press Banca,13
+S00996,A207,Press Banca,13
+S00997,A207,Press Banca,13
+S00998,A207,Press Banca,13
+S00999,A207,Press Banca,13
+S01000,A207,Press Banca,13
+S01001,A244,Press Banca,0
+S01002,A207,Sentadilla,15
+S01003,A247,Sentadilla,0
+S01004,A247,Press Banca,0
+S01005,A252,Press Banca,0
+S01006,A252,Press Banca,0
+S01007,A253,Press Banca,0
+S01008,A253,Press Banca,0
+S01009,A253,Press Banca,0
+S01010,A256,Sentadilla,0
+S01011,A256,Sentadilla,0
+S01012,A257,Peso Muerto,0
+S01013,A255,Sentadilla,0
+S01014,A257,Sentadilla,0
+S01015,A256,Press Banca,0
+S01016,A257,Peso Muerto,0
+S01017,A254,Peso Muerto,0
+S01018,A005,Sentadilla,100
+S01019,A005,Sentadilla,100
+S01020,A005,Sentadilla,100
+S01021,A258,Press Banca,0
+S01022,A258,Press Banca,0
+S01023,A258,Press Banca,0
+S01024,A258,Press Banca,0
+S01025,A258,Press Banca,0
+S01026,A141,Dominada,38
+S01027,A141,Dominada,38
+S01028,A141,Dominada,39
+S01029,A260,Sentadilla,0
+S01030,A248,Sentadilla,0
+S01031,A248,Sentadilla,0
+S01032,A207,Press Militar,18
+S01033,A207,Press Militar,18
+S01034,A207,Press Militar,18
+S01035,A207,Press Militar,18
+S01036,A207,Press Militar,19
+S01037,A207,Press Militar,19
+S01038,A207,Press Militar,19
+S01039,A207,Press Militar,19
+S01040,A207,Press Militar,19
+S01041,A207,Press Militar,19
+S01042,A207,Press Militar,19
+S01043,A207,Press Militar,19
+S01044,A207,Press Militar,19
+S01045,A207,Press Militar,19
+S01046,A207,Press Militar,19
+S01047,A207,Press Militar,19
+S01048,A207,Press Militar,19
+S01049,A207,Press Militar,19
+S01050,A207,Press Militar,19
+S01051,A207,Press Militar,19
+S01052,A207,Press Militar,19
+S01053,A249,Sentadilla,0
+S01054,A246,Sentadilla,0
+S01055,A263,Sentadilla,0
+S01056,A263,Sentadilla,0
+S01057,A264,Sentadilla,0
+S01058,A265,Sentadilla,0
+S01059,A261,Press Banca,0
+S01060,A250,Press Banca,0
+S01061,A246,Press Banca,0
+S01062,A246,Press Banca,0
+S01063,A251,Press Banca,0
+S01064,A262,Press Banca,0
+S01065,A263,Press Banca,0
+S01066,A246,Press Banca,0
+S01067,A262,Press Banca,0
+S01068,A251,Press Banca,0
+S01069,A263,Press Banca,0
+S01070,A246,Press Banca,0
+S01071,A262,Press Banca,0
+S01072,A263,Press Banca,0
+S01073,A246,Press Banca,0
+S01074,A246,Press Banca,0
+S01075,A262,Press Banca,0
+S01076,A263,Press Banca,0
+S01077,A266,Sentadilla,0
+S01078,A266,Press Banca,0
+S01079,A246,Sentadilla,1
+S01080,A268,Sentadilla,0
+S01081,A267,Sentadilla,0
+S01082,A246,Sentadilla,1
+S01083,A268,Sentadilla,0
+S01084,A267,Sentadilla,0
+S01085,A246,Sentadilla,1
+S01086,A268,Sentadilla,0
+S01087,A267,Sentadilla,0
+S01088,A246,Sentadilla,1
+S01089,A268,Sentadilla,0
+S01090,A267,Sentadilla,0
+S01091,A267,Sentadilla,0
+S01092,A213,Sentadilla,12
+S01093,A213,custom,12
+S01094,A269,Sentadilla,0
+S01095,A269,Sentadilla,0
+S01096,A269,Sentadilla,0
+S01097,A269,Sentadilla,0
+S01098,A269,Press Banca,0
+S01099,A270,Press Banca,0
+S01100,A220,Press Banca,18
+S01101,A220,Press Banca,18
+S01102,A223,Press Banca,17
+S01103,A223,Press Banca,17
+S01104,A223,Press Banca,17
+S01105,A223,Press Banca,17
+S01106,A223,Press Banca,17
+S01107,A005,Peso Muerto,107
+S01108,A275,Peso Muerto,0
+S01109,A254,Peso Muerto,7
+S01110,A084,Peso Muerto,47
+S01111,A084,Dominada,47
+S01112,A084,Dominada,47
+S01113,A213,Peso Muerto,16
+S01114,A247,Sentadilla,10
+S01115,A245,Sentadilla,0
+S01116,A247,Sentadilla,10
+S01117,A245,Sentadilla,0
+S01118,A247,Sentadilla,10
+S01119,A245,Sentadilla,0
+S01120,A244,Sentadilla,11
+S01121,A245,Sentadilla,0
+S01122,A276,Press Banca,0
+S01123,A276,Press Banca,0
+S01124,A276,Press Banca,0
+S01125,A276,Press Militar,0
+S01126,A276,Remo,0
+S01127,A279,Press Banca,0
+S01128,A084,custom,49
+S01129,A084,custom,49
+S01130,A084,Remo,49
+S01131,A223,Peso Muerto,22
+S01132,A279,custom,0
+S01133,A279,custom,0
+S01134,A279,custom,0
+S01135,A279,custom,0
+S01136,A279,custom,0
+S01137,A279,Sentadilla,0
+S01138,A279,Sentadilla,0
+S01139,A279,Sentadilla,0
+S01140,A279,Sentadilla,0
+S01141,A279,Sentadilla,0
+S01142,A279,Sentadilla,0
+S01143,A279,Sentadilla,0
+S01144,A279,Sentadilla,0
+S01145,A279,Peso Muerto,0
+S01146,A279,Peso Muerto,0
+S01147,A279,Peso Muerto,0
+S01148,A279,Peso Muerto,0
+S01149,A279,Peso Muerto,0
+S01150,A279,Peso Muerto,0
+S01151,A279,Peso Muerto,0
+S01152,A279,Hip Thrust,0
+S01153,A279,Hip Thrust,0
+S01154,A279,Hip Thrust,0
+S01155,A279,Hip Thrust,0
+S01156,A279,Hip Thrust,0
+S01157,A279,Hip Thrust,0
+S01158,A279,Hip Thrust,0
+S01159,A279,Hip Thrust,0
+S01160,A279,Hip Thrust,0
+S01161,A279,Hip Thrust,0
+S01162,A279,Hip Thrust,0
+S01163,A279,Hip Thrust,0
+S01164,A207,Sentadilla,27
+S01165,A207,Sentadilla,27
+S01166,A207,Sentadilla,27
+S01167,A207,Sentadilla,27
+S01168,A207,Sentadilla,27
+S01169,A207,Sentadilla,27
+S01170,A280,Press Banca,0
+S01171,A207,Sentadilla,28
+S01172,A207,Sentadilla,28
+S01173,A282,Sentadilla,0
+S01174,A282,Sentadilla,0
+S01175,A084,Hip Thrust,51
+S01176,A084,Hip Thrust,51
+S01177,A084,custom,51
+S01178,A084,custom,51
+S01179,A084,custom,51
+S01180,A084,custom,51
+S01181,A084,Fondos,51
+S01182,A213,Sentadilla,20
+S01183,A213,custom,20
+S01184,A218,Press Banca,48
+S01185,A218,Press Banca,48
+S01186,A218,Press Banca,48
+S01187,A218,Press Banca,48
+S01188,A218,Sentadilla,48
+S01189,A218,Sentadilla,48
+S01190,A207,Press Banca,29
+S01191,A084,Peso Muerto,54
+S01192,A084,Press Banca,54
+S01193,A084,Dominada,54
+S01194,A213,Sentadilla,23
+S01195,A213,custom,23
+S01196,A084,Sentadilla,56
+S01197,A223,Sentadilla,28
+S01198,A084,custom,56
+S01199,A084,custom,56
+S01200,A084,Remo,56
+S01201,A088,Peso Muerto,77
+S01202,A088,Peso Muerto,77
+S01203,A279,custom,7
+S01204,A279,custom,7
+S01205,A279,custom,7
+S01206,A279,custom,7
+S01207,A279,custom,7
+S01208,A279,custom,7
+S01209,A279,Peso Muerto,7
+S01210,A279,Sentadilla,7
+S01211,A279,Hip Thrust,7
+S01212,A285,Sentadilla,0
+S01213,A285,Sentadilla,0
+S01214,A286,Remo,0
+S01215,A286,Remo,0
+S01216,A286,Remo,0
+S01217,A286,Remo,0
+S01218,A288,Peso Muerto,0
+S01219,A288,Peso Muerto,0
+S01220,A084,custom,58
+S01221,A084,custom,58
+S01222,A084,Fondos,58
+S01223,A290,Press Banca,0
+S01224,A290,Press Banca,0
+S01225,A290,Press Banca,0
+S01226,A290,Dominada,0
+S01227,A290,Dominada,0
+S01228,A290,Dominada,0
+S01229,A290,Dominada,0
+S01230,A290,Dominada,0
+S01231,A290,Press Banca,0
+S01232,A290,Dominada,0
+S01233,A290,Dominada,0
+S01234,A290,Press Banca,0
+S01235,A291,Sentadilla,0
+S01236,A238,Press Banca,0
+S01237,A238,Press Banca,0
+S01238,A286,Press Banca,3
+S01239,A286,Press Banca,3
+S01240,A286,Press Banca,3
+S01241,A286,Press Banca,3
+S01242,A286,Press Banca,3
+S01243,A239,custom,26
+S01244,A239,custom,26
+S01245,A239,custom,26
+S01246,A239,custom,26
+S01247,A084,Peso Muerto,62
+S01248,A084,Press Banca,62
+S01249,A084,Dominada,62
+S01250,A005,Sentadilla,124
+S01251,A279,Sentadilla,14
+S01252,A279,Sentadilla,14
+S01253,A356,Sentadilla,0
+S01254,A084,Sentadilla,64
+S01255,A084,custom,64
+S01256,A300,Peso Muerto,0
+S01257,A084,custom,64
+S01258,A301,Sentadilla,0
+S01259,A300,Sentadilla,0
+S01260,A301,Press Banca,0
+S01261,A300,Press Banca,0
+S01262,A301,Peso Muerto,0
+S01263,A238,Sentadilla,3
+S01264,A238,Sentadilla,3
+S01265,A238,Sentadilla,3
+S01266,A238,Sentadilla,3
+S01267,A308,Sentadilla,0
+S01268,A310,Sentadilla,0
+S01269,A313,Sentadilla,0
+S01270,A311,Sentadilla,0
+S01271,A312,Sentadilla,0
+S01272,A308,Sentadilla,0
+S01273,A310,Sentadilla,0
+S01274,A313,Sentadilla,0
+S01275,A311,Sentadilla,0
+S01276,A312,Sentadilla,0
+S01277,A315,Sentadilla,0
+S01278,A314,Sentadilla,0
+S01279,A317,Sentadilla,0
+S01280,A306,Sentadilla,0
+S01281,A304,Sentadilla,0
+S01282,A302,Sentadilla,0
+S01283,A307,Sentadilla,0
+S01284,A303,Sentadilla,0
+S01285,A316,Sentadilla,0
+S01286,A309,Sentadilla,0
+S01287,A318,Press Banca,0
+S01288,A318,Press Banca,0
+S01289,A318,Press Banca,0
+S01290,A084,Hip Thrust,65
+S01291,A084,custom,65
+S01292,A084,custom,65
+S01293,A084,Fondos,65
+S01294,A127,Sentadilla,0
+S01295,A127,Sentadilla,0
+S01296,A127,Sentadilla,0
+S01297,A319,Press Banca,0
+S01298,A320,Peso Muerto,0
+S01299,A320,Peso Muerto,0
+S01300,A320,Peso Muerto,0
+S01301,A320,Sentadilla,0
+S01302,A320,Sentadilla,0
+S01303,A320,Sentadilla,0
+S01304,A320,Press Banca,0
+S01305,A320,Press Banca,0
+S01306,A320,Press Banca,0
+S01307,A127,Sentadilla,0
+S01308,A127,Sentadilla,0
+S01309,A127,Sentadilla,0
+S01310,A127,Sentadilla,0
+S01311,A127,Sentadilla,0
+S01312,A127,Press Banca,0
+S01313,A127,Press Banca,0
+S01314,A127,Press Banca,0
+S01315,A299,Sentadilla,0
+S01316,A321,Peso Muerto,0
+S01317,A321,Peso Muerto,0
+S01318,A321,Sentadilla,0
+S01319,A321,Sentadilla,0
+S01320,A321,Sentadilla,0
+S01321,A321,Sentadilla,0
+S01322,A321,Sentadilla,0
+S01323,A321,Sentadilla,0
+S01324,A321,Press Banca,0
+S01325,A321,Press Banca,0
+S01326,A322,Press Banca,0
+S01327,A322,Press Banca,0
+S01328,A322,Peso Muerto,0
+S01329,A322,Peso Muerto,0
+S01330,A322,Peso Muerto,0
+S01331,A322,Sentadilla,0
+S01332,A322,Sentadilla,0
+S01333,A322,Sentadilla,0
+S01334,A218,Sentadilla,65
+S01335,A218,Sentadilla,65
+S01336,A218,Sentadilla,65
+S01337,A218,Sentadilla,66
+S01338,A218,Sentadilla,66
+S01339,A218,Sentadilla,66
+S01340,A084,Peso Muerto,69
+S01341,A084,Press Banca,69
+S01342,A084,Dominada,69
+S01343,A326,Sentadilla,0
+S01344,A326,Sentadilla,0
+S01345,A326,Press Banca,0
+S01346,A326,Hip Thrust,0
+S01347,A326,Press Militar,0
+S01348,A326,Peso Muerto,0
+S01349,A326,Peso Muerto,0
+S01350,A218,Press Banca,66
+S01351,A218,Press Banca,67
+S01352,A302,Peso Muerto,4
+S01353,A025,Peso Muerto,119
+S01354,A032,Peso Muerto,112
+S01355,A309,Peso Muerto,4
+S01356,A037,Peso Muerto,111
+S01357,A327,Peso Muerto,0
+S01358,A041,Peso Muerto,119
+S01359,A041,Peso Muerto,119
+S01360,A022,Peso Muerto,112
+S01361,A022,Peso Muerto,112
+S01362,A026,Peso Muerto,104
+S01363,A026,Peso Muerto,104
+S01364,A313,Peso Muerto,5
+S01365,A313,Peso Muerto,5
+S01366,A312,Peso Muerto,5
+S01367,A312,Peso Muerto,5
+S01368,A038,Peso Muerto,119
+S01369,A049,Peso Muerto,112
+S01370,A304,Peso Muerto,4
+S01371,A328,Peso Muerto,0
+S01372,A330,Press Banca,0
+S01373,A218,Peso Muerto,69
+S01374,A312,Press Banca,6
+S01375,A304,Press Banca,6
+S01376,A327,Press Banca,2
+S01377,A305,Press Banca,0
+S01378,A049,Press Banca,113
+S01379,A038,Press Banca,121
+S01380,A023,Press Banca,121
+S01381,A029,Press Banca,121
+S01382,A022,Press Banca,114
+S01383,A041,Press Banca,121
+S01384,A041,Press Banca,121
+S01385,A025,Press Banca,121
+S01386,A032,Press Banca,114
+S01387,A020,Press Banca,121
+S01388,A309,Press Banca,6
+S01389,A039,Press Banca,114
+S01390,A039,Press Banca,114
+S01391,A026,Press Banca,106
+S01392,A026,Press Banca,106
+S01393,A313,Press Banca,7
+S01394,A313,Press Banca,7
+S01395,A040,Press Banca,121
+S01396,A021,Press Banca,0
+S01397,A021,Press Banca,0
+S01398,A334,Peso Muerto,0
+S01399,A334,Peso Muerto,0
+S01400,A334,Peso Muerto,0
+S01401,A334,Sentadilla,0
+S01402,A334,Sentadilla,0
+S01403,A334,Press Banca,0
+S01404,A335,Press Banca,0
+S01405,A335,Peso Muerto,0
+S01406,A335,Peso Muerto,0
+S01407,A335,Sentadilla,0
+S01408,A336,Sentadilla,0
+S01409,A336,Sentadilla,0
+S01410,A336,Sentadilla,0
+S01411,A337,Sentadilla,0
+S01412,A338,Sentadilla,0
+S01413,A339,Sentadilla,0
+S01414,A340,Sentadilla,0
+S01415,A338,Sentadilla,0
+S01416,A339,Sentadilla,0
+S01417,A337,Sentadilla,0
+S01418,A338,Sentadilla,0
+S01419,A339,Sentadilla,0
+S01420,A340,Sentadilla,0
+S01421,A337,Sentadilla,0
+S01422,A338,Sentadilla,0
+S01423,A339,Sentadilla,0
+S01424,A340,Sentadilla,0
+S01425,A337,Sentadilla,0
+S01426,A338,Sentadilla,0
+S01427,A339,Sentadilla,0
+S01428,A340,Sentadilla,0
+S01429,A337,Sentadilla,0
+S01430,A338,Sentadilla,0
+S01431,A337,Sentadilla,0
+S01432,A341,Peso Muerto,0
+S01433,A337,Sentadilla,0
+S01434,A341,Press Banca,0
+S01435,A125,Peso Muerto,76
+S01436,A337,Press Banca,0
+S01437,A338,Press Banca,0
+S01438,A339,Press Banca,0
+S01439,A125,Sentadilla,77
+S01440,A340,Press Banca,0
+S01441,A337,Press Banca,0
+S01442,A125,Press Banca,77
+S01443,A338,Press Banca,0
+S01444,A339,Press Banca,0
+S01445,A339,Press Banca,0
+S01446,A340,Press Banca,0
+S01447,A337,Press Banca,0
+S01448,A338,Press Banca,0
+S01449,A339,Press Banca,0
+S01450,A340,Press Banca,0
+S01451,A337,Press Banca,0
+S01452,A338,Press Banca,0
+S01453,A339,Press Banca,0
+S01454,A340,Press Banca,0
+S01455,A337,Press Banca,0
+S01456,A339,Press Banca,0
+S01457,A279,Sentadilla,23
+S01458,A279,Sentadilla,23
+S01459,A279,Sentadilla,23
+S01460,A218,Press Militar,70
+S01461,A279,Peso Muerto,23
+S01462,A254,Peso Muerto,35
+S01463,A254,Peso Muerto,35
+S01464,A254,Press Banca,35
+S01465,A254,Press Banca,35
+S01466,A254,Press Banca,35
+S01467,A254,Press Banca,35
+S01468,A218,Press Banca,72
+S01469,A170,Press Banca,69
+S01470,A170,Press Banca,69
+S01471,A170,Press Banca,69
+S01472,A343,Press Banca,0
+S01473,A218,Sentadilla,73
+S01474,A025,Sentadilla,127
+S01475,A302,Sentadilla,12
+S01476,A039,Sentadilla,119
+S01477,A313,Sentadilla,12
+S01478,A035,Sentadilla,119
+S01479,A035,Sentadilla,119
+S01480,A026,Sentadilla,112
+S01481,A308,Sentadilla,12
+S01482,A308,Press Banca,12
+S01483,A043,Press Banca,112
+S01484,A043,Press Banca,112
+S01485,A048,Press Banca,119
+S01486,A046,Press Banca,119
+S01487,A046,Press Banca,119
+S01488,A046,Press Banca,119
+S01489,A028,Press Banca,112
+S01490,A028,Press Banca,112
+S01491,A054,Press Banca,118
+S01492,A054,Press Banca,118
+S01493,A317,Press Banca,12
+S01494,A317,Press Banca,12
+S01495,A315,Press Banca,12
+S01496,A315,Press Banca,12
+S01497,A022,Press Banca,119
+S01498,A022,Press Banca,119
+S01499,A045,Press Banca,127
+S01500,A305,Press Banca,5
+S01501,A328,Press Banca,7
+S01502,A328,Press Banca,7
+S01503,A328,Press Banca,7
+S01504,A328,Press Banca,7
+S01505,A328,Press Banca,7
+S01506,A328,Press Banca,7
+S01507,A048,Press Banca,119
+S01508,A048,Press Banca,119
+S01509,A084,Peso Muerto,77
+S01510,A084,Dominada,77
+S01511,A084,Remo,77
+S01512,A170,Sentadilla,71
+S01513,A218,Peso Muerto,75
+S01514,A218,Peso Muerto,75
+S01515,A084,Sentadilla,79
+S01516,A084,custom,79
+S01517,A084,custom,79
+S01518,A084,custom,79
+S01519,A084,custom,79
+S01520,A218,Press Militar,77
+S01521,A344,Sentadilla,0
+S01522,A346,Peso Muerto,0
+S01523,A346,Peso Muerto,0
+S01524,A346,Peso Muerto,0
+S01525,A346,Peso Muerto,0
+S01526,A346,Peso Muerto,0
+S01527,A346,Peso Muerto,0
+S01528,A346,Peso Muerto,0
+S01529,A346,Peso Muerto,0
+S01530,A347,Sentadilla,0
+S01531,A346,Peso Muerto,0
+S01532,A346,Peso Muerto,0
+S01533,A346,Peso Muerto,0
+S01534,A084,Hip Thrust,81
+S01535,A084,custom,81
+S01536,A084,custom,81
+S01537,A084,Fondos,81
+S01538,A352,Dominada,0
+S01539,A352,Dominada,0
+S01540,A352,Sentadilla,1
+S01541,A353,Sentadilla,0
+S01542,A353,Sentadilla,0
+S01543,A353,Sentadilla,0
+S01544,A094,custom,0
+S01545,A084,Peso Muerto,83
+S01546,A084,Press Banca,83
+S01547,A084,Dominada,83
+S01548,A084,Remo,83
+S01549,A355,Sentadilla,0
+S01550,A355,Press Banca,0
+S01551,A355,Press Banca,0
+S01552,A355,Hip Thrust,0
+S01553,A355,Peso Muerto,0
+S01554,A138,Sentadilla,48
+S01555,A138,Press Militar,48
+S01556,A138,Hip Thrust,48
+S01557,A138,Press Banca,48
+S01558,A357,Sentadilla,0
+S01559,A357,Sentadilla,0
+S01560,A005,Press Banca,147
+S01561,A005,Peso Muerto,147
+S01562,A084,Sentadilla,86
+S01563,A084,custom,86
+S01564,A084,custom,86
+S01565,A226,Sentadilla,0
+S01566,A359,Sentadilla,0
+S01567,A359,Sentadilla,0
+S01568,A359,Sentadilla,0
+S01569,A359,Sentadilla,0
+S01570,A359,Sentadilla,0
+S01571,A359,Sentadilla,0
+S01572,A360,Sentadilla,0
+S01573,A360,Sentadilla,0
+S01574,A359,Sentadilla,0
+S01575,A360,Sentadilla,0
+S01576,A353,Sentadilla,7
+S01577,A353,Sentadilla,7
+S01578,A094,custom,7
+S01579,A353,Sentadilla,7
+S01580,A361,Press Banca,0
+S01581,A362,Press Banca,0
+S01582,A362,Press Banca,0
+S01583,A362,Press Banca,0
+S01584,A362,Press Banca,0
+S01585,A362,curl biceps,0
+S01586,A362,curl biceps,0
+S01587,A362,curl biceps,0
+S01588,A362,curl biceps,0
+S01589,A362,curl biceps,0
+S01590,A363,Sentadilla,0
+S01591,A041,Peso Muerto,140
+S01592,A035,Peso Muerto,132
+S01593,A303,Peso Muerto,25
+S01594,A328,Peso Muerto,20
+S01595,A023,Peso Muerto,140
+S01596,A020,Peso Muerto,140
+S01597,A363,Sentadilla,0
+S01598,A025,Peso Muerto,140
+S01599,A046,Peso Muerto,132
+S01600,A309,Peso Muerto,25
+S01601,A363,Sentadilla,0
+S01602,A038,Peso Muerto,140
+S01603,A049,Peso Muerto,132
+S01604,A306,Peso Muerto,25
+S01605,A039,Peso Muerto,133
+S01606,A022,Peso Muerto,133
+S01607,A352,Sentadilla,9
+S01608,A363,Sentadilla,0
+S01609,A363,Sentadilla,0
+S01610,A363,Sentadilla,0
+S01611,A313,Peso Muerto,26
+S01612,A048,Peso Muerto,133
+S01613,A312,Peso Muerto,26
+S01614,A026,Peso Muerto,126
+S01615,A029,Peso Muerto,140
+S01616,A366,Sentadilla,0
+S01617,A366,Sentadilla,0
+S01618,A366,Sentadilla,0
+S01619,A366,Sentadilla,0
+S01620,A366,Sentadilla,0
+S01621,A358,Sentadilla,0
+S01622,A369,Sentadilla,0
+S01623,A370,curl biceps,0
+S01624,A370,Press Banca,0
+S01625,A371,Sentadilla,0
+S01626,A371,Sentadilla,0
+S01627,A371,Sentadilla,0
+S01628,A372,Sentadilla,0
+S01629,A373,Press Banca,0
+S01630,A373,Hip Thrust,0
+S01631,A373,Press Militar,0
+S01632,A373,Peso Muerto,0
+S01633,A367,Sentadilla,0
+S01634,A375,Sentadilla,0
+S01635,A375,Sentadilla,0
+S01636,A376,Sentadilla,0
+S01637,A376,Sentadilla,0
+S01638,A376,Sentadilla,0
+S01639,A376,Sentadilla,0
+S01640,A376,Sentadilla,0
+S01641,A376,Sentadilla,0
+S01642,A376,Press Militar,0
+S01643,A376,Press Militar,0
+S01644,A376,Press Militar,0
+S01645,A084,Peso Muerto,97
+S01646,A084,custom,97
+S01647,A093,custom,0
+S01648,A094,custom,14
+S01649,A094,Dominada,14
+S01650,A094,Dominada,14
+S01651,A094,Dominada,14
+S01652,A094,Dominada,14
+S01653,A378,Press Banca,0
+S01654,A378,Press Banca,0
+S01655,A379,Sentadilla,0
+S01656,A084,Press Banca,100
+S01657,A084,Remo,100
+S01658,A084,Sentadilla,100
+S01659,A084,Sentadilla,100
+S01660,A084,custom,100
+S01661,A380,Sentadilla,0
+S01662,A380,Sentadilla,0
+S01663,A380,Sentadilla,0
+S01664,A381,Sentadilla,0
+S01665,A382,Hip Thrust,0
+S01666,A382,Hip Thrust,0
+S01667,A382,Hip Thrust,0
+S01668,A382,Hip Thrust,0
+S01669,A093,custom,6
+S01670,A093,Press Banca,6
+S01671,A093,custom,6
+S01672,A164,Dominada,0
+S01673,A163,Dominada,0
+S01674,A385,Press Banca,0
+S01675,A385,Press Banca,0
+S01676,A385,Press Banca,0
+S01677,A385,Press Banca,0
+S01678,A385,Press Banca,0
+S01679,A385,Press Banca,0
+S01680,A386,Press Banca,0
+S01681,A386,Remo,0
+S01682,A385,Remo,0
+S01683,A385,Press Militar,0
+S01684,A385,Press Militar,0
+S01685,A385,custom,0
+S01686,A357,Sentadilla,19
+S01687,A357,Sentadilla,19
+S01688,A357,Sentadilla,19
+S01689,A357,Sentadilla,19
+S01690,A357,Sentadilla,19
+S01691,A357,Sentadilla,19
+S01692,A357,Sentadilla,19
+S01693,A357,Sentadilla,19
+S01694,A394,Peso Muerto,0
+S01695,A394,Peso Muerto,0
+S01696,A393,custom,0
+S01697,A385,Hip Thrust,0
+S01698,A141,Dominada,105
+S01699,A141,Dominada,105
+S01700,A399,Dominada,0
+S01701,A399,Dominada,0
+S01702,A399,Dominada,0
+S01703,A399,Dominada,0
+S01704,A399,Dominada,0
+S01705,A399,Dominada,0
+S01706,A399,Dominada,0
+S01707,A399,Dominada,0
+S01708,A399,Dominada,0
+S01709,A399,Dominada,0
+S01710,A398,Dominada,0
+S01711,A398,Dominada,0
+S01712,A398,Dominada,0
+S01713,A398,Dominada,0
+S01714,A398,Dominada,0
+S01715,A398,Dominada,0
+S01716,A398,Dominada,0
+S01717,A398,Dominada,0
+S01718,A398,Dominada,0
+S01719,A398,Dominada,0
+S01720,A398,Dominada,0
+S01721,A398,Dominada,0
+S01722,A398,Dominada,0
+S01723,A400,Dominada,0
+S01724,A400,Dominada,0
+S01725,A400,dominada,0
+S01726,A400,Dominada,0
+S01727,A400,Dominada,0
+S01728,A396,Dominada,0
+S01729,A396,Dominada,0
+S01730,A396,Dominada,0
+S01731,A396,Dominada,0
+S01732,A396,Dominada,0
+S01733,A401,Sentadilla,0
+S01734,A397,Dominada,0
+S01735,A397,Dominada,0
+S01736,A397,Dominada,0
+S01737,A397,Dominada,0
+S01738,A403,Dominada,0
+S01739,A403,Dominada,0
+S01740,A402,Dominada,0
+S01741,A402,Dominada,0
+S01742,A403,Dominada,2
+S01743,A403,Dominada,2
+S01744,A403,Dominada,2
+S01745,A403,Dominada,2
+S01746,A403,Dominada,2
+S01747,A403,Dominada,2
+S01748,A403,Dominada,2
+S01749,A403,Dominada,2
+S01750,A403,Dominada,2
+S01751,A397,Dominada,3
+S01752,A397,Dominada,3
+S01753,A407,Press Banca,0
+S01754,A407,Press Militar,0
+S01755,A404,custom,0
+S01756,A404,custom,0
+S01757,A404,custom,0
+S01758,A404,custom,0
+S01759,A405,Press Banca,0
+S01760,A408,Sentadilla,0
+S01761,A408,Press Banca,0
+S01762,A405,Press Banca,2
+S01763,A406,Press Banca,0
+S01764,A406,Press Banca,0
+S01765,A409,custom,0
+S01766,A410,custom,0
+S01767,A409,custom,0
+S01768,A410,custom,0
+S01769,A410,custom,0
+S01770,A405,Press Banca,6
+S01771,A355,Sentadilla,76
+S01772,A355,Press Banca,76
+S01773,A355,Press Militar,76
+S01774,A355,Peso Muerto,76
+S01775,A355,Peso Muerto,76
+S01776,A405,Press Banca,10
+S01777,A355,Peso Muerto,76
+S01778,A355,Peso Muerto,76
+S01779,A355,Peso Muerto,76
+S01780,A355,Peso Muerto,76
+S01781,A409,Sentadilla,8
+S01782,A409,Sentadilla,8
+S01783,A406,Sentadilla,22
+S01784,A411,Sentadilla,0
+S01785,A411,Press Banca,0
+S01786,A411,Hip Thrust,0
+S01787,A411,Press Militar,0
+S01788,A411,Peso Muerto,0

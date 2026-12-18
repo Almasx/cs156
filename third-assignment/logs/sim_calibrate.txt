@@ -1,0 +1,10 @@
+bench reps kept 1166, first reps 259, athletes 96
+Spearman p vs mean velocity -0.807 (p is load / the dataset velocity based 1RM)
+CHEST 0.332 m, ELBOW_RATIO 3.0, ADD_RATIO 2.0, V0 1.9, HILL_K 5.0, rmse vs first rep medians (6 bins) 0.051 m/s
+  p 0.3 to 0.5: public first rep median 0.923, sim 0.989
+  p 0.5 to 0.6: public first rep median 0.775, sim 0.779
+  p 0.6 to 0.7: public first rep median 0.723, sim 0.655
+  p 0.7 to 0.8: public first rep median 0.545, sim 0.537
+  p 0.8 to 0.9: public first rep median 0.465, sim 0.422
+  p 0.9 to 1.1: public first rep median 0.335, sim 0.266
+grid edges: V0 1.0 to 6.0, HILL_K 0.1 to 5.0

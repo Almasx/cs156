@@ -1,0 +1,28 @@
+tau_sh 48.8 Nm per arm
+load 135 lb (p=0.49): sim reps 13, fitted curve 12.8, first rep vel 0.86 m/s, mean power 399 W
+load 175 lb (p=0.64): sim reps 10, fitted curve 10.1, first rep vel 0.67 m/s, mean power 411 W
+load 215 lb (p=0.78): sim reps 8, fitted curve 7.5, first rep vel 0.50 m/s, mean power 373 W
+load 245 lb (p=0.89): sim reps 5, fitted curve 5.3, first rep vel 0.37 m/s, mean power 356 W
+load 265 lb (p=0.97): sim reps 3, fitted curve 3.2, first rep vel 0.27 m/s, mean power 302 W
+consistency check, heavier load -> fewer or equal reps: True
+grip 1.0x: ROM 37.7 cm
+grip 1.4x: ROM 37.3 cm
+grip 1.8x: ROM 36.0 cm
+grip 2.2x: ROM 33.7 cm
+check wider grip -> shorter ROM: True
+                  reps    rom  one_rm_lb  ...  r_reps  r_stress  reward
+technique                                 ...                          
+textbook             8  0.368    274.214  ...     0.8    -1.418   0.128
+powerlifter wide     0  0.343    182.809  ...     0.0    -0.000   0.000
+close grip           3  0.377    219.371  ...     0.3    -1.017  -0.233
+straight line        8  0.368    274.214  ...     0.8    -1.418   0.105
+bounce bro          11  0.368    310.542  ...     1.1    -1.724   0.047
+slow tempo           7  0.368    274.214  ...     0.7    -1.409  -0.212
+
+[6 rows x 9 columns]
+---
+1RM check, full readiness
+textbook (touch -0.08, lowering 2.0 s) 274.2 lb
+textbook with touch -0.06 only 310.5 lb
+textbook with lowering 0.4 s only 274.2 lb
+bounce bro (touch -0.06, lowering 0.4 s) 310.5 lb
